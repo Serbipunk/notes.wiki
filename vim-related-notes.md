@@ -10,6 +10,13 @@
 
 [link](https://tosbourn.com/copy-paste-vim/)
 
+## priv-cursor position
+
+ctrl + o
+
+## return cursor
+
+ctrl + i
 
 ## vim scrolling screen
 
@@ -85,13 +92,13 @@ auto indenting: set autoindent
 https://stackoverflow.com/questions/2462794/indent-or-comment-several-text-lines-with-vi
 https://stackoverflow.com/questions/1676632/whats-a-quick-way-to-comment-uncomment-lines-in-vim
 
-## priv-cursor position
 
-ctrl + o
+# vim highlight
 
-## return cursor
+```
+:set hlsearch
+/search world
 
-ctrl + i
-
-
+:nohlsearch
+```
 
