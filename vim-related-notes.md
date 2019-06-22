@@ -9,3 +9,89 @@
 * Press P to paste it before your cursor, or p to paste it after the cursor.
 
 [link](https://tosbourn.com/copy-paste-vim/)
+
+
+## vim scrolling screen
+
+ctrl + e 向上滚一行（fix cursor at curtain line, just scroll screen line by line）
+
+ctrl + y 向下滚一行 (same as ctrl + e)
+
+ctrl + u 向上滚半屏
+
+ctrl + d 向下滚半屏
+
+[link](http://vimcdoc.sourceforge.net/doc/scroll.html)
+
+
+## vim undo and re-undo
+
+undo: u
+re-undo: ctrl + r
+
+
+## duplicate one line
+
+yy + p
+dumplicate n line
+
+nyy + p n = 1, 2, 3, 4...
+
+
+## split
+
+:split
+
+:split xxx（要打开的文件名）
+
+## join
+
+:join
+
+
+## jump between window
+
+<CTRL＋W> k：跳转到上面的窗口 （若为大写K，则是把当前窗口调至上方）
+
+<CTRL＋W> j：跳转到下面的窗口 （类似于上）
+
+
+## same line jump by word ? (confusing)
+
+command mode 'b'
+
+
+## set vim indent = 4 space
+
+```
+filetype plugin indent on
+set tabstop=4
+set shiftwidth=4
+set expandtab
+```
+[link](https://stackoverflow.com/questions/234564/tab-key-4-spaces-and-auto-indent-after-curly-braces-in-vim)
+
+
+
+## vim tips and tricks
+
+auto indenting: set autoindent
+
+[link](https://www.cs.oberlin.edu/~kuperman/help/vim/indenting.html)
+
+
+## comment & uncomment line in vim
+
+https://stackoverflow.com/questions/2462794/indent-or-comment-several-text-lines-with-vi
+https://stackoverflow.com/questions/1676632/whats-a-quick-way-to-comment-uncomment-lines-in-vim
+
+## priv-cursor position
+
+ctrl + o
+
+## return cursor
+
+ctrl + i
+
+
+
