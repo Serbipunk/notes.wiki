@@ -2,7 +2,7 @@ putting-up of TF has much more barriers than pytorch. Here is the memo of instal
 
 ## 障碍-1
 
-####症状：
+#### 症状：
 ```
 Requirement already satisfied: h5py in ./anaconda3/lib/python3.7/site-packages (from keras-applications>=1.0.6->tensorflow-gpu==1.14.0) (2.8.0)
 Installing collected packages: grpcio, setuptools, markdown, protobuf, absl-py, tensorboard, astor, google-pasta, tensorflow-estimator, gast, wrapt, keras-preprocessing, termcolor, tensorflow-gpu
@@ -16,7 +16,9 @@ Cannot uninstall 'wrapt'. It is a distutils installed project and thus we cannot
 #### 魔改命令
 `sudo pip install tensorflow_gpu-1.14.0-cp37-cp37m-manylinux1_x86_64.whl --ignore-installed wrapt`
 
-## 魔改-2
+------------
+
+## 障碍-2
 
 #### 症状：numpy版本不匹配
 
