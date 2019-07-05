@@ -13,9 +13,9 @@ A program that performs lexical analysis may be termed a lexer, tokenizer,[1] or
 ## nltk.word_tokenize 's implementation
 
 #### api
-`def word_tokenize(text, language='english', preserve_line=False)`
+`def word_tokenize(text, language='english', preserve_line=False) -> [tokens]`
 
-#### word_tokenize.__doc__
+#### word_tokenize.\__doc\__
 ```
     Return a tokenized copy of *text*,
     using NLTK's recommended word tokenizer
@@ -31,4 +31,21 @@ A program that performs lexical analysis may be termed a lexer, tokenizer,[1] or
     :type preserve_line: bool
 ```
 
+#### example
+
+```
+
+```
+
 `s1 = word_tokenize('NULL'+line1.strip('\n'))`
+
+
+#### nltk install punkt tokenizer
+
+```
+  Resource punkt not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt')
+```
