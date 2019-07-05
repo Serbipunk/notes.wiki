@@ -7,6 +7,7 @@ In computer science, lexical analysis, lexing or tokenization is the process of 
 在计算机科学中，词汇分析(lexical analysis或lexing或tokenization) 是将一系列“字符序列”（所谓字符序列，例如在程序源代码或网页码中的字符序列）转换为一些列“标志”（所谓标志，是具有差别意义的单词）的过程。
 
 A program that performs lexical analysis may be termed a lexer, tokenizer,[1] or scanner, though scanner is also a term for the first stage of a lexer. A lexer is generally combined with a parser, which together analyze the syntax of programming languages, web pages, and so forth. 
+
 一个做词汇分析的程序，可能被命名为lexer, tokenizer, 或scanner（尽管scanner是初级阶段的lexer）。一个lexer通常由某个解析器组成（该解析器用来分析源代码的语法，网页的语法或类似的语法）。
 
 
@@ -63,3 +64,5 @@ s1 = word_tokenize('he argued that they needed more time to finish the project')
 ```
 
 ## reference of punkt
+
+[punkt-nltk-python doc](https://kite.com/python/docs/nltk.tokenize.punkt)
