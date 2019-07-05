@@ -34,7 +34,19 @@ A program that performs lexical analysis may be termed a lexer, tokenizer,[1] or
 #### example
 
 ```
+s1 = word_tokenize('he argued that they needed more time to finish the project')
 
+>>> ['he',
+ 'argued',
+ 'that',
+ 'they',
+ 'needed',
+ 'more',
+ 'time',
+ 'to',
+ 'finish',
+ 'the',
+ 'project']
 ```
 
 `s1 = word_tokenize('NULL'+line1.strip('\n'))`
@@ -49,3 +61,5 @@ A program that performs lexical analysis may be termed a lexer, tokenizer,[1] or
   >>> import nltk
   >>> nltk.download('punkt')
 ```
+
+## reference of punkt
