@@ -22,8 +22,7 @@ So hallowed and so gracious is the time.
 So I brought to you that
 所以我帶給你們
 
-Merry Merry Christmas and Happy New Year to you all.
-祝大家聖誕快樂快樂，新年快樂。
 
 
-[greetings from Chuck](https://www.youtube.com/watch?v=T-D1KVIuvjA)
+
+[MV: greetings from Chuck](https://www.youtube.com/watch?v=T-D1KVIuvjA)
