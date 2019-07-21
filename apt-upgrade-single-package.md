@@ -1,0 +1,1 @@
+apt-get install --only-upgrade <packagename>
