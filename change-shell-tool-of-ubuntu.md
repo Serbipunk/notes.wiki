@@ -1,0 +1,1 @@
+`chsh -s shell_bin username`
