@@ -24,3 +24,15 @@ Further help:
   man brew
   https://docs.brew.sh
 ```
+
+## common usage
+
+[link1](https://apple.stackexchange.com/questions/101090/list-of-all-packages-installed-using-homebrew)
+
+#### show package
+
+`brew list &lt;package_name>`
+
+#### show dependency relation
+
+`brew deps --tree --installed`
