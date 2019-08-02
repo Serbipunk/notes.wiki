@@ -1,0 +1,2 @@
+/Users/admin/work/haomaiyi_origin/FaceReconstructionV2ForBackend/models/attribute_detector
+
