@@ -1,3 +1,5 @@
 /Users/admin/work/haomaiyi_origin/FaceReconstructionV2ForBackend/models/attribute_detector
 
 /Users/admin/work/haomaiyi_origin/FaceReconstructionV2ForBackend/models/Face3dHeadPose
+
+/Users/admin/work/haomaiyi_origin/FaceReconstructionV2ForBackend/models/attribute_detector
