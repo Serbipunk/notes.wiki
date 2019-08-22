@@ -20,7 +20,7 @@ logger.warning("Something maybe fail.")
 logger.info("Finish")
 ```
 
-```
+```python
 import logging
 logger = logging.getLogger(__name__)
 logger.setLevel(level = logging.INFO)
@@ -43,7 +43,7 @@ logger.info("Finish")
 
 ## logging.getLogger
 
-```
+```python
 In [4]: print(logging.getLogger.__doc__)
 
     Return a logger with the specified name, creating it if necessary.
