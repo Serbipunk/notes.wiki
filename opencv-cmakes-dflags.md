@@ -10,7 +10,8 @@
 * BUILD_PROTOBUF (ON)
 * BUILD_TBB (OFF)
 * BUILD_TIFF (OFF)
-* 
+* BUILD_WEBP (OFF) ???
+
 
 # making language interface
 
@@ -37,9 +38,10 @@ there is a BUILD_LIST feature, where you can specify the modules you want , over
 
 --------
 
-# Building method
+# Building preference
 
 * BUILD\_USE\_SYMLINKS (OFF)
+* BUILD\_WITH\_DEBUG\_INFO (OFF)
 
 # unknown
 
