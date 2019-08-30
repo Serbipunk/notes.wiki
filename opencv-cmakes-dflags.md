@@ -1,7 +1,7 @@
 # Dependency
 
 * BUILD_CUDA_STUBS  (OFF)
-* BUILD_IPP_IW (ON)  [Intel(R) Integrated Performance Primitives (Intel IPP) Integration Wrappers](https://software.intel.com/en-us/ippiw-dev-guide-and-reference-introducing-integration-wrappers-for-intel-integrated-performance-primitives) threading related
+* BUILD_IPP_IW (ON)  [Intel(R) Integrated Performance Primitives (Intel IPP) Integration Wrappercores in yours](https://software.intel.com/en-us/ippiw-dev-guide-and-reference-introducing-integration-wrappers-for-intel-integrated-performance-primitives) threading related
 *  BUILD\_WITH\_DYNAMIC\_IPP (OFF)  
 * BUILD_ITT (ON) [Intel ITT API](https://software.intel.com/en-us/articles/intel-itt-api-open-source) old profiling library [example](https://github.com/opencv/opencv/issues/9119)
 * BUILD_JASPER (OFF) [JasPer is a free implementation of the JPEG-2000 Part-1 standard by Intel](https://software.intel.com/en-us/articles/jasper-installation-bkm)
