@@ -1,1 +1,1 @@
-linux - eclipse :  alt + shift + wrap
+linux - eclipse :  alt + shift + y [link](https://stackoverflow.com/questions/39597007/how-do-you-enable-word-wrap-by-default-in-eclipse)
