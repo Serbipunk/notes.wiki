@@ -14,10 +14,12 @@ class subprocess.STARTUPINFO
     hStdInput
 
         If dwFlags specifies STARTF_USESTDHANDLES, this attribute is the standard input handle for the process. If STARTF_USESTDHANDLES is not specified, the default for standard input is the keyboard buffer.
+        明确设置为STARTF_USETDHANDLES，则该属性使用标准输入具柄。如果没指定，默认输入为键盘buffer。
 
     hStdOutput
 
         If dwFlags specifies STARTF_USESTDHANDLES, this attribute is the standard output handle for the process. Otherwise, this attribute is ignored and the default for standard output is the console window’s buffer.
+        明确设为STARTF_USESTDHANDLES，则该属性置顶标准输出；否则，输出到windows console buffer中。
 
     hStdError
 
