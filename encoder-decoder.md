@@ -1,0 +1,1 @@
+https://courses.cs.washington.edu/courses/cse576/17sp/notes/Sachin_Talk.pdf
