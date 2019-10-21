@@ -50,3 +50,54 @@ In [4]: print(logging.getLogger.__doc__)
 
     If no name is specified, return the root logger.
 ```
+
+
+## 在调用层定义一个具有特定命名的logger，由被调层使用上层配置进行输出
+
+invoker.py
+
+```python
+(base) Macintosh-2:python_log admin$
+(base) Macintosh-2:python_log admin$ ls
+(base) Macintosh-2:python_log admin$
+import logging
+from logging.handlers import RotatingFileHandler
+
+
+logger = logging.getLogger('okra_slave')
+logger.setLevel(level = logging.DEBUG)
+# define a RotatingFileHandler to hold $backupCount amount of logging files, whose size is $maxBytes
+rHandler = RotatingFileHandler("log-2.txt", maxBytes = 10*1024*1024, backupCount = 10)
+
+rHandler.setLevel(logging.DEBUG)
+formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+rHandler.setFormatter(formatter)
+
+console = logging.StreamHandler()
+console.setLevel(logging.DEBUG)
+console.setFormatter(formatter)
+
+logger.addHandler(rHandler)
+logger.addHandler(console)
+
+
+from sub_module import make_some_noise
+
+make_some_noise()
+```
+
+
+sub_module.py
+
+```python
+import logging
+
+logger = logging.getLogger("okra_slave")
+
+
+def make_some_noise():
+        logger.info("Start print log")
+        logger.debug("Do something")
+        logger.warning("Something maybe fail.")
+        logger.info("Finish")
+```
