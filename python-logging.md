@@ -57,9 +57,6 @@ In [4]: print(logging.getLogger.__doc__)
 invoker.py
 
 ```python
-(base) Macintosh-2:python_log admin$
-(base) Macintosh-2:python_log admin$ ls
-(base) Macintosh-2:python_log admin$
 import logging
 from logging.handlers import RotatingFileHandler
 
