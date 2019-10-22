@@ -101,4 +101,5 @@ if __name__ == "__main__":
 ```
 
 https://stackoverflow.com/questions/42948798/understanding-zmqs-hwm
-
+https://github.com/zeromq/pyzmq/issues/276
+https://stackoverflow.com/questions/44145964/zeromq-can-someone-please-explain-how-hwm-works
