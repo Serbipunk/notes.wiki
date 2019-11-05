@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/52010555/configure-eclipse-for-c-with-eigen-library
