@@ -1,3 +1,6 @@
+https://www.vultr.com/docs/how-to-install-rabbitmq-on-ubuntu-16-04-47
+
+
 ## ack and nack
 
 [link](https://www.rabbitmq.com/confirms.html)
