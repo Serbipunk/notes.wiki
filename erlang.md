@@ -1,3 +1,5 @@
+https://hostpresto.com/community/tutorials/how-to-install-erlang-on-ubuntu-16-04/
+
 ## install
 
 ```bash
@@ -6,3 +8,4 @@ sudo dpkg -i erlang-solutions_1.0_all.deb
 
 sudo apt-get install erlang
 ```
+
