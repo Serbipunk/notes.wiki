@@ -9,3 +9,6 @@ sudo dpkg -i erlang-solutions_1.0_all.deb
 sudo apt-get install erlang
 ```
 
+## version
+
+`erl -eval 'erlang:display(erlang:system_info(otp_release)), halt().'  -noshell`
