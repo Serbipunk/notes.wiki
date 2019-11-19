@@ -1,3 +1,7 @@
+reference book:
+
+CGAL Arrangements and Their Applications: A Step-by-Step Guide (Geometry and Computing Book 7) 
+
 https://doc.cgal.org/latest/Manual/index.html
 
 geometric algorithms in the form of a C++ library
