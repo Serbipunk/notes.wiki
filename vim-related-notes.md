@@ -102,3 +102,6 @@ https://stackoverflow.com/questions/1676632/whats-a-quick-way-to-comment-uncomme
 :nohlsearch
 ```
 
+# vim move cursor
+
+With the CTRL-O and CTRL-I command you can go to cursor positions before older jumps, and back again
