@@ -22,3 +22,6 @@ fuck pip source
 https://amber-md.github.io/pytraj/latest/tutorials/remote_jupyter_notebook
 
 
+## jupyter-shortcut
+
+blank area: press `h`
