@@ -4,8 +4,16 @@ Project - Property - C/C++ General - Paths and Symbols
 
 https://stackoverflow.com/questions/52010555/configure-eclipse-for-c-with-eigen-library
 
-
 ## debug & watch line by line
+
+### no source available for main()
+
+in a sentence, add `-g` to CPP
+
+https://stackoverflow.com/questions/2324602/no-source-available-for-main-error-when-debugging-simple-c-in-eclipse-with
+
+
+
 
 
 
