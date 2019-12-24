@@ -12,6 +12,12 @@ in a sentence, add `-g` to CPP
 
 https://stackoverflow.com/questions/2324602/no-source-available-for-main-error-when-debugging-simple-c-in-eclipse-with
 
+## other tricks
+
+official guide
+
+https://www.eclipse.org/community/eclipse_newsletter/2017/april/article2.php
+
 
 
 
