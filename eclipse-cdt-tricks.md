@@ -18,7 +18,11 @@ official guide
 
 https://www.eclipse.org/community/eclipse_newsletter/2017/april/article2.php
 
+## tool view
 
+window - show View
+
+## 
 
 
 
