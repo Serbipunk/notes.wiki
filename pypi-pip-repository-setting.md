@@ -4,7 +4,9 @@ tuna: https://mirrors.tuna.tsinghua.edu.cn/help/pypi/
 pip install -i https://pypi.tuna.tsinghua.edu.cn/simple pip -U
 
 
-windows:
+## windows
+
+`$(userprofile)/pip/pip.ini`
 
 ```
 [global]
