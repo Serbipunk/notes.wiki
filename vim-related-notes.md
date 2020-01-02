@@ -105,3 +105,13 @@ https://stackoverflow.com/questions/1676632/whats-a-quick-way-to-comment-uncomme
 # vim move cursor
 
 With the CTRL-O and CTRL-I command you can go to cursor positions before older jumps, and back again
+
+# current vimrc
+
+```bash
+set number
+set tabstop=2
+set autoindent
+set expandtab
+set hlsearch
+```
