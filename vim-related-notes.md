@@ -115,3 +115,7 @@ set autoindent
 set expandtab
 set hlsearch
 ```
+
+# search current word
+
+`ctrl + #`
