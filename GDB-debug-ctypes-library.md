@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/22261745/debug-library-loaded-with-ctypes-using-gdb
