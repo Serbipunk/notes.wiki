@@ -1,0 +1,1 @@
+http://ccmusa.org/biblesays/biblesays.aspx?id=tr2017_05
