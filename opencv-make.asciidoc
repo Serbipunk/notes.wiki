@@ -1,0 +1,8 @@
+```make
+OPENCV_CFLAGS = $(shell pkg-config --cflags opencv)
+OPENCV_LDFLAGS = $(shell pkg-config --libs opencv)
+all: main
+
+main: main.cc
+        g++ --std=c++11 $< $(OPENCV_LDFLAGS) -o $@
+```
