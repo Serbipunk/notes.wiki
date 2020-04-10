@@ -1,0 +1,1 @@
+https://www.webopedia.com/TERM/R/random_access.html
