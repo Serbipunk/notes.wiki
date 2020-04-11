@@ -12,3 +12,5 @@ Icon=my_application.png
 Terminal=false
 ```
 https://askubuntu.com/questions/1026528/adding-custom-programs-to-favourites-of-ubuntu-dock
+
+`/usr/share/applications/*.desktop`
