@@ -8,3 +8,7 @@
 ## kill all sessions
 
 `pkill -f tmux`
+
+`tmux kill-session -a`
+
+https://askubuntu.com/questions/868186/how-to-kill-all-tmux-sessions-or-at-least-multiple-sessions-from-the-cli
