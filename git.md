@@ -9,4 +9,21 @@ https://backlog.com/git-tutorial/tw/stepup/stepup2_3.html
 
 https://stackoverflow.com/questions/1911109/how-do-i-clone-a-specific-git-branch
 
+## ignore file
+
+```
+The following paths are ignored by one of your .gitignore files:
+CMakeLists.txt
+Use -f if you really want to add them.
+```
+
+`git add -v -f iceberg/static/icon`
+
+https://stackoverflow.com/questions/49638204/the-following-paths-are-ignored-by-one-of-your-gitignore-files/49638370
+
+## list git config
+
+`$ git config --[system|global|local] --list`
+
+https://www.jianshu.com/p/1ae2ff6c90de
 
