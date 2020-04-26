@@ -27,3 +27,8 @@ https://stackoverflow.com/questions/49638204/the-following-paths-are-ignored-by-
 
 https://www.jianshu.com/p/1ae2ff6c90de
 
+```
+git config --local user.email "mingran@live.com"
+git config --local user.name baimr
+```
+
