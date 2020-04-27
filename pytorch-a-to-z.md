@@ -10,5 +10,16 @@ A sequential container.
 ## bmm
 
 
+## randn
+
+```
+randn(...)
+    randn(*sizes, out=None, dtype=None, layout=torch.strided, device=None, requires_grad=False) -> Tensor
+    
+    Returns a tensor filled with random numbers from **a normal distribution
+    with mean `0` and variance `1` (also called the standard normal
+    distribution).**
+```
+
 
 
