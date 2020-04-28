@@ -1,0 +1,1 @@
+https://askubuntu.com/questions/4507/how-do-i-disable-middle-mouse-button-click-paste
