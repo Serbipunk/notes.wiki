@@ -21,5 +21,12 @@ randn(...)
     distribution).**
 ```
 
+## grid_sample
+
+grid_sample(input, grid, mode='bilinear', padding_mode='zeros')
+
+
+warped_cloth = F.grid_sample(c, grid, padding_mode='border')
+
 
 
