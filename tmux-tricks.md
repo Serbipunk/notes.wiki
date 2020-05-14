@@ -19,3 +19,6 @@ no solution
 
 https://v2ex.com/t/379440
 
+## resize when other session opened
+
+`set-window-option -g aggressive-resize on`
