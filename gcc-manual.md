@@ -14,7 +14,7 @@ If no shared version of libgcc was built when the compiler was configured, these
 The most common of these is when the application wishes to throw and catch exceptions across different shared libraries. 
 最常见的情况是程序想在共享（动态）多个库之间抛出、捕获异常。
 In that case, each of the libraries as well as the **application itself** should use the shared libgcc.
-这种情况下，每个库，以及调用库的程序必须使用动态的libgcc。
+这种情况下，每个库，以及**调用库的程序**必须使用动态的libgcc。
 
 
     Therefore, the G++ driver automatically adds -shared-libgcc whenever you build a shared library or a main executable, because C++ programs typically use exceptions, so this is the right thing to do.
