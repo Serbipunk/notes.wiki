@@ -3,6 +3,7 @@ https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html
 
 ## -shared-libgcc 和 -static-libgcc
 
+```
     On systems that provide libgcc as a shared library, these options force the use of either the shared or static version, respectively. 在将libgcc作为共享（动态）库的系统中，这个选项强制要求使用libgcc的共享或者静态版本
 If no shared version of libgcc was built when the compiler was configured, these options have no effect.
 如果没有共享(动态)版本的libgcc，这个选项木有作用。
@@ -17,3 +18,4 @@ In that case, each of the libraries as well as the **application itself** should
     If, instead, you use the GCC driver to create shared libraries, you may find that they are not always linked with the shared libgcc. If GCC finds, at its configuration time, that you have a non-GNU linker or a GNU linker that does not support option --eh-frame-hdr, it links the shared version of libgcc into shared libraries by default. Otherwise, it takes advantage of the linker and optimizes away the linking with the shared version of libgcc, linking with the static version of libgcc by default. This allows exceptions to propagate through such shared libraries, without incurring relocation costs at library load time.
 
     However, if a library or main executable is supposed to throw or catch exceptions, you must link it using the G++ driver, or using the option -shared-libgcc, such that it is linked with the shared libgcc.
+```
