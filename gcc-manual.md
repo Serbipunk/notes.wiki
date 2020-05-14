@@ -4,13 +4,17 @@ https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html
 ## -shared-libgcc 和 -static-libgcc
 
 ```
-    On systems that provide libgcc as a shared library, these options force the use of either the shared or static version, respectively. 在将libgcc作为共享（动态）库的系统中，这个选项强制要求使用libgcc的共享或者静态版本
+    On systems that provide libgcc as a shared library, these options force the use of either the shared or static version, respectively. 
+在将libgcc作为共享（动态）库的系统中，这个选项强制要求使用libgcc的共享或者静态版本
 If no shared version of libgcc was built when the compiler was configured, these options have no effect.
 如果没有共享(动态)版本的libgcc，这个选项木有作用。
 
-    There are several situations in which an application should use the shared libgcc instead of the static version. 有一些情况，非使用共享（动态）版的libgcc不可。
-The most common of these is when the application wishes to throw and catch exceptions across different shared libraries. 最常见的情况是程序想在共享（动态）库中抛出、捕获一场。
-In that case, each of the libraries as well as the **application itself** should use the shared libgcc.这种情况下，每个库，以及调用库的程序必须使用动态的libgcc。
+    There are several situations in which an application should use the shared libgcc instead of the static version. 
+有一些情况，非使用共享（动态）版的libgcc不可。
+The most common of these is when the application wishes to throw and catch exceptions across different shared libraries. 
+最常见的情况是程序想在共享（动态）库中抛出、捕获异常。
+In that case, each of the libraries as well as the **application itself** should use the shared libgcc.
+这种情况下，每个库，以及调用库的程序必须使用动态的libgcc。
 
 
     Therefore, the G++ driver automatically adds -shared-libgcc whenever you build a shared library or a main executable, because C++ programs typically use exceptions, so this is the right thing to do.
