@@ -9,6 +9,9 @@ https://www.oracle.com/technetwork/cn/articles/servers-storage-dev/stablecpluspl
 https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html
 
 
+https://blog.csdn.net/wpc320/article/details/8424956
+
+
 ## -shared-libgcc 和 -static-libgcc
 
 ```
