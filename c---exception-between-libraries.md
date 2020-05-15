@@ -1,3 +1,11 @@
+https://program-think.blogspot.com/2009/01/cxx-cross-platform-develop-3-exception.html
+
+在c++没有abi标准，所以跨库的异常要慎用！（https://www.zhihu.com/question/39148567）
+
+https://www.oracle.com/technetwork/cn/articles/servers-storage-dev/stablecplusplusabi-333927-zhs.html
+
+
+
 https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html
 
 
