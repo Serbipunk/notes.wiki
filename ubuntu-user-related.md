@@ -11,3 +11,9 @@ https://linuxize.com/post/how-to-create-a-sudo-user-on-ubuntu/
 ## check user is root
 
 `sudo whoami`
+
+## change password
+
+`sudo passwd $NAME`
+
+https://www.cyberciti.biz/faq/change-a-user-password-in-ubuntu-linux-using-passwd/
