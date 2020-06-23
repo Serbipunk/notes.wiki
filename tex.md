@@ -1,3 +1,8 @@
+# easy editor
+
+https://latexlive.com/
+
+
 # setCJKmainfont in OSX
 
 ```tex
