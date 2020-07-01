@@ -32,3 +32,14 @@ git config --local user.email "mingran@live.com"
 git config --local user.name baimr
 ```
 
+
+# branch related
+
+a melt-pot like doc
+
+https://forum.freecodecamp.org/t/push-a-new-local-branch-to-a-remote-git-repository-and-track-it-too/13222
+
+
+
+
+
