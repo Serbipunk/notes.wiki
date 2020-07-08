@@ -2,6 +2,10 @@ https://man7.org/linux/man-pages/man8/ldconfig.8.html
 
   ldconfig - configure dynamic linker run-time bindings
 
+用法
+
+https://linux.101hacks.com/unix/ldconfig/
+
   
 ```
        /sbin/ldconfig [-nNvXV] [-f conf] [-C cache] [-r root] directory...
