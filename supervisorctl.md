@@ -95,4 +95,8 @@ Supervisor具有一个简单的事件通知协议，该协议可以使用任何�
 服务于Web UI的同一HTTP服务器提供XML-RPC接口，该接口可用于询问和控制管理程序及其运行的程序。请参阅XML-RPC API文档。
 
 
+http://supervisord.org/running.html
+
+# 运行supervisor
+
 
