@@ -22,3 +22,10 @@ https://v2ex.com/t/379440
 ## resize when other session opened
 
 `set-window-option -g aggressive-resize on`
+
+
+## enable mouse
+
+https://stackoverflow.com/questions/7798103/how-to-enable-scrolling-in-tmux-panels-with-mouse-wheel
+
+`set -g mouse on`
