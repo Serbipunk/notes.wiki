@@ -1,4 +1,4 @@
-```
+```c++
 /*
  * Example program for creating an OpenGL context with EGL for offscreen
  * rendering with a framebuffer.
