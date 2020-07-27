@@ -16,8 +16,12 @@ https://stackoverflow.com/questions/13417198/rabbitmq-zombie-consumers
 
 
 rabbitmq好像也有僵尸消费者，大概原因是消费者失去链接，但无法反馈任务失败，所以一直处于处理状态（unacked）。
+
 https://stackoverflow.com/questions/13417198/rabbitmq-zombie-consumers
-平台建议是设置心跳帧检测。把这个处理状态的任务退回队列继续处理。
+
+平台建议是设置心跳帧检测。把僵尸消息检查出来，任务退回队列继续处理。
+
+
 
 通过RabbitMQ后台 -> Connections -> overview里找到（人工确认）僵尸消费者 -> Force Close关掉。
 
