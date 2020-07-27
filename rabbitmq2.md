@@ -19,7 +19,7 @@ rabbitmq好像也有僵尸消费者，大概原因是消费者失去链接，但
 
 https://stackoverflow.com/questions/13417198/rabbitmq-zombie-consumers
 
-平台建议是设置心跳帧检测。把僵尸消息检查出来，任务退回队列继续处理。
+平台建议是服务器设置心跳帧检测。把僵尸消息检查出来，任务退回队列继续处理。
 
 
 
