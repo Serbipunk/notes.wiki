@@ -23,7 +23,7 @@ https://stackoverflow.com/questions/13417198/rabbitmq-zombie-consumers
 
 
 
-通过RabbitMQ后台 -> Connections -> overview里找到（人工确认）僵尸消费者 -> Force Close关掉。
+通过RabbitMQ后台 -> Connections -> overview里找到（需要人工确认）僵尸消费者 -> Force Close关掉。
 
 
 
