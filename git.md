@@ -40,6 +40,17 @@ a melt-pot like doc
 https://forum.freecodecamp.org/t/push-a-new-local-branch-to-a-remote-git-repository-and-track-it-too/13222
 
 
+## create branch
 
+```
+git checkout -b your_branch
+git push -u origin your_branch
+```
 
+## fetch remote branch
+
+```
+git fetch
+git checkout origin/your_branch
+```
 
