@@ -1,0 +1,1 @@
+https://askubuntu.com/questions/147462/how-can-i-change-the-tty-colors
