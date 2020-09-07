@@ -26,4 +26,27 @@ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 python get-pip.py
 ```
 
+## set config file
 
+Per-user:
+
+On Unix the default configuration file is: `$HOME/.config/pip/pip.conf`
+
+ which respects the `XDG_CONFIG_HOME` environment variable.
+
+
+https://pip.pypa.io/en/stable/user_guide/
+
+example:
+
+```
+[global]
+index-url = http://pypi.douban.com/simple #豆瓣源，可以换成其他的源
+extra-index-url = https://pypi.tuna.tsinghua.edu.cn/simple
+trusted-host = 
+    pypi.douban.com            #添加豆瓣源为可信主机，要不然可能报错
+    pypi.tuna.tsinghua         #清华
+timeout = 120
+```
+
+https://www.jianshu.com/p/ac4df573b9d9
