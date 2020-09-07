@@ -50,3 +50,8 @@ timeout = 120
 ```
 
 https://www.jianshu.com/p/ac4df573b9d9
+
+
+## dev feature list
+
+https://pip.pypa.io/en/stable/news/
