@@ -1,3 +1,10 @@
+## cheatsheet
+
+`sudo supervisorctl status`
+`sudo supervisorctl update XXXX`
+`sudo supervisorctl start|stop|restart XXXX`
+
+
 http://supervisord.org/
 
 ## introduction
