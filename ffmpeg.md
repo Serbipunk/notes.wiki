@@ -10,5 +10,7 @@ https://stackoverflow.com/questions/11400248/using-ffmpeg-to-get-video-info-why-
 
 https://stackoverflow.com/questions/24087249/ffmpeg-change-resolution-of-the-video-with-aspect-ratio
 
+## clip video
 
-
+`ffmpeg -i movie.mp4 -ss 00:00:03 -t 00:00:08 -async 1 cut.mp4`
+https://stackoverflow.com/questions/18444194/cutting-the-videos-based-on-start-and-end-time-using-ffmpeg
