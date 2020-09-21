@@ -4,3 +4,15 @@ Run -> Edit Configuration
 
 https://blog.csdn.net/congcongnanian97/article/details/107943248
 
+## add additional folder to PYTHONPATH
+
+```
+Adding interpreter paths in PyCharm:
+
+Project Settings/Project Interpreter: select "settings" icon
+Project Interpreters: select "tree" icon
+Interpreter Paths: select "plus" icon
+```
+![im](https://i.stack.imgur.com/4KCTQ.png)
+
+https://stackoverflow.com/questions/48947494/add-directory-to-python-path-in-pycharm
