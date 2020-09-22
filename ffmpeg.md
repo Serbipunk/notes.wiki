@@ -17,4 +17,9 @@ https://stackoverflow.com/questions/24087249/ffmpeg-change-resolution-of-the-vid
 https://stackoverflow.com/questions/18444194/cutting-the-videos-based-on-start-and-end-time-using-ffmpeg
 
 
+## video to image
+
+`ffmpeg -i input.mp4 -vf fps=1 out%d.png`
+
+https://stackoverflow.com/questions/40088222/ffmpeg-convert-video-to-images
 
