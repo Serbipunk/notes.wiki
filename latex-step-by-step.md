@@ -1,4 +1,8 @@
 
+## best reference by now 
+
+https://www.math.uci.edu/~xiangwen/pdf/LaTeX-Math-Symbols.pdf
+
 
 `\widetilde{a}`
 
