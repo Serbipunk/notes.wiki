@@ -17,3 +17,10 @@ hollow letter
 `\mathbb{R} `
 
 https://tex.stackexchange.com/questions/104274/real-number-symbol-utf-8-%E2%84%9D-in-xetex
+
+argmin
+
+`\underset{x}{\mathrm{argmin}}`
+
+https://tex.stackexchange.com/questions/5223/command-for-argmin-or-argmax
+
