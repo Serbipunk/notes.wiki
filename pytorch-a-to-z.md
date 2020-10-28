@@ -1,3 +1,7 @@
+## presision
+
+`torch.set_printoptions(precision=10)`
+
 ## sequential
 
 ```
