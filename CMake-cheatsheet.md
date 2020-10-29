@@ -4,6 +4,10 @@
 
 `message([STATUS] "CMAKE_BINARY_DIR: " ${CMAKE_BINARY_DIR})`
 
+## define output directory
+
+`SET(EXECUTABLE_OUTPUT_PATH ${CMAKE_BINARY_DIR}/bin)`
+
 
 ## 命令表
 
