@@ -1,5 +1,10 @@
 # CMake cheatsheet
 
+## message
+
+`message([STATUS] "CMAKE_BINARY_DIR: " ${CMAKE_BINARY_DIR})`
+
+
 ## 命令表
 
 | 命令 | 含义 | 例子 | 文档 | 额外注释 |
