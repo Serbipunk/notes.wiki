@@ -1,0 +1,2 @@
+https://gcc.gnu.org/onlinedocs/gcc/Extended-Asm.html
+
