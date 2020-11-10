@@ -26,3 +26,5 @@ bbs.pharcyde.org
 
 endofthelinebbs.com
 
+
+vert.synchro.net   水量很足
