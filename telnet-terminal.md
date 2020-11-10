@@ -6,3 +6,9 @@
 https://bbslist.github.io/
 
 
+
+https://synchro.net/sbbslist.html
+
+
+
+
