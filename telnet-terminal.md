@@ -11,4 +11,19 @@ https://synchro.net/sbbslist.html
 
 
 
+bbs.newtoncity.org
+
+1stchoicecore.co.nz
+
+freeway.apana.org.au
+
+bbs.efectolinux.com
+
+
+# 花哨的网站
+
+bbs.pharcyde.org 
+
+
+
 
