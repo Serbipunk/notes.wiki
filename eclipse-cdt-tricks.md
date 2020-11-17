@@ -27,7 +27,12 @@ window - show View
 http://vrapper.sourceforge.net/documentation/?topic=configuration
 
 
+## working directory
 
+https://www.eclipse.org/forums/index.php/t/1102809/
 
+`Run -> Run Configurations -> < select your program> -> Arguments tab -> set working directory at bottom of this tab.`
+
+`Run -> Run Configurations -> < select your program> -> working directory input box`
 
 
