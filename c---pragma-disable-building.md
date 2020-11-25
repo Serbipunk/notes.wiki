@@ -6,3 +6,5 @@
 #pragma GCC diagnostic ignored "-Wpadded"
 #endif
 ```
+
+https://github.com/serge-rgb/TinyJPEG/blob/master/tiny_jpeg.h
