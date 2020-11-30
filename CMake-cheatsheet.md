@@ -1,5 +1,12 @@
 # CMake cheatsheet
 
+## find_package
+
+```
+find_package(OpenCV)
+MESSAGE("### opencv found: ${OpenCV_FOUND}")
+```
+
 ## target_link_libraries的库属性
 
 https://blog.csdn.net/turbock/article/details/90034787
