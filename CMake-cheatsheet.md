@@ -2,7 +2,7 @@
 
 ## dirs
 
-`${CMAKE_CURRENT_SOURCE_DIR}` 貌似是CMakeLists.txt的文件夹
+`${CMAKE_CURRENT_SOURCE_DIR}` 貌似是 `CMakeLists.txt` 的文件夹
 
 
 ## find_package
