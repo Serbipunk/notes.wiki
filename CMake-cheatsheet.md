@@ -1,5 +1,10 @@
 # CMake cheatsheet
 
+## dirs
+
+`${CMAKE_CURRENT_SOURCE_DIR}` 貌似是CMakeLists.txt的文件夹
+
+
 ## find_package
 
 ```
