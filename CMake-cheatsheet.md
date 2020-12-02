@@ -1,5 +1,38 @@
 # CMake cheatsheet
 
+## os platform
+
+Detect Microsoft Windows
+```
+if(WIN32)
+    # for Windows operating system in general
+endif()
+```
+
+Or:
+```
+if(MSVC OR MSYS OR MINGW)
+    # for detecting Windows compilers
+endif()
+```
+
+Detect Apple MacOS
+```
+if(APPLE)
+    # for MacOS X or iOS, watchOS, tvOS (since 3.10.3)
+endif()
+```
+
+Detect Unix and Linux
+
+```cmake
+if(UNIX AND NOT APPLE)
+    # for Linux, BSD, Solaris, Minix
+endif()
+```
+
+
+
 ## dirs
 
 `${CMAKE_CURRENT_SOURCE_DIR}` 貌似是 `CMakeLists.txt` 的文件夹
