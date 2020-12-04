@@ -1,3 +1,8 @@
+## capitalize and vice-versa
+
+* `ctrl shift + x`  to upper letters   
+* `ctrl shift + y`  to lower letters
+
 ## adding unresolved library like eigen3
 
 Project - Property - C/C++ General - Paths and Symbols
