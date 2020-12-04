@@ -1,5 +1,16 @@
 # CMake cheatsheet
 
+## include 
+
+Load and run CMake code from a file or module.  https://cmake.org/cmake/help/latest/command/include.html
+
+```
+include(<file|module> [OPTIONAL] [RESULT_VARIABLE <var>]
+                      [NO_POLICY_SCOPE])
+```
+
+
+
 ## source_group
 
 定义了一个源文件的group，在IDE project生成时。生成源文件group时，有2种签名。
