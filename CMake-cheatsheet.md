@@ -1,5 +1,13 @@
 # CMake cheatsheet
 
+## source_group
+
+定义了一个源文件的group，在IDE project生成时。生成源文件group时，有2种签名。
+
+`source_group(<name> [FILES <src>...] [REGULAR_EXPRESSION <regex>])`
+
+`source_group ("${_target_folder}" FILES "${_file}")`
+
 ## os platform
 
 Detect Microsoft Windows
