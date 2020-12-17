@@ -1,3 +1,5 @@
+`echo xxx_file_list.txt | xargs -i echo cp {} {}.back`
+
 `find -name "debug_markdown*" -print0 | xargs -0 du -h`
 
 
