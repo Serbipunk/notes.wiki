@@ -1,5 +1,10 @@
 # CMake cheatsheet
 
+## cmake-variables
+
+https://cmake.org/cmake/help/latest/manual/cmake-variables.7.html
+
+
 ## include 
 
 Load and run CMake code from a file or module.  https://cmake.org/cmake/help/latest/command/include.html
