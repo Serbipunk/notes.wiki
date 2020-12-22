@@ -9,3 +9,10 @@ zxvf
 tar.bz2
 
 jxvf
+
+
+tar.xz
+
+xJf
+
+
