@@ -2,6 +2,8 @@ dead simple version
 
 https://backlog.com/git-tutorial/tw/stepup/stepup2_3.html
 
+best tutorial  https://backlog.com/git-tutorial/tw/    https://backlog.com/git-tutorial/cn/stepup/stepup1_1.html
+
 
 ## clone version
 
