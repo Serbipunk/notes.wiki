@@ -21,5 +21,7 @@ Out[17]: datetime.datetime(2019, 9, 26, 10, 44, 5, 926970)
 ```
 In [19]: dt1.strftime('%Y-%m-%d %H:%M:%S,%f')
 Out[19]: '2019-09-26 10:44:05,926970'
+
+datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S,%f')
 ```
 
