@@ -1,3 +1,8 @@
+https://quickref.me/vim
+
+top line gg
+last line G
+
 ## copy paste words
 
 
