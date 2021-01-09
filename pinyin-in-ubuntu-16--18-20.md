@@ -8,3 +8,9 @@ http://ubuntuhandbook.org/index.php/2016/07/2-best-chinese-pinyin-im-ubuntu-16-0
 
 https://blog.csdn.net/rznice/article/details/79841790
 
+## 20 --> ibus
+
+sudo apt-get install fcitx-googlepinyin
+
+https://blog.csdn.net/a805607966/article/details/105874756
+
