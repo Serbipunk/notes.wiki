@@ -1,0 +1,1 @@
+https://zh.cppreference.com/w/cpp/language/storage_duration
