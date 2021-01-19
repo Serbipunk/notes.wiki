@@ -1,5 +1,6 @@
 https://bugs.python.org/issue24053
 
+```
 Python defines some BSDish exit codes in the os module:
 
     EX_CANTCREAT = 73
@@ -18,3 +19,4 @@ Python defines some BSDish exit codes in the os module:
     EX_TEMPFAIL = 75
     EX_UNAVAILABLE = 69
     EX_USAGE = 64
+```
