@@ -57,3 +57,18 @@ git fetch
 git checkout origin/your_branch
 ```
 
+## merge to master
+
+```
+git checkout master
+git pull origin master
+git merge test
+git push origin master
+```
+
+## clone all branches
+
+https://stackoverflow.com/questions/67699/how-to-clone-all-remote-branches-in-git
+```
+
+```
