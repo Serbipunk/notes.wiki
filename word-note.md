@@ -13,3 +13,20 @@ n.
     威尔逊氏病的典型症状。
 
 
+-------
+
+deficiency
+
+缺乏常用释义
+英 [dɪˈfɪʃnsi]美 [dɪˈfɪʃnsi]
+n.
+缺乏;不足;缺陷;缺点;赤字
+[例句]
+A budget deficiency of $96 billion.
+960亿美元的预算赤字。
+
+------
+
+
+[变形]
+复数：deficiencies
