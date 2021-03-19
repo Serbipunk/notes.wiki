@@ -33,4 +33,35 @@ grid_sample(input, grid, mode='bilinear', padding_mode='zeros')
 warped_cloth = F.grid_sample(c, grid, padding_mode='border')
 
 
+## load saved model
+
+
+https://github.com/soeaver/Parsing-R-CNN/blob/master/utils/checkpointer.py#L21
+
+```python
+def load_weights(model, weights_path, local_rank=0):
+    try:
+        weights_dict = torch.load(weights_path, map_location=torch.device("cpu"))['model']
+    except:
+        weights_dict = torch.load(weights_path, map_location=torch.device("cpu"))
+    weights_dict = strip_prefix_if_present(weights_dict, prefix='module.')
+    model_state_dict = model.state_dict()
+    model_state_dict, mismatch_keys = align_and_update_state_dicts(model_state_dict, weights_dict, -1)
+    model.load_state_dict(model_state_dict)
+    logging_rank('The mismatch keys: {}.'.format(list(mismatch_params_filter(sorted(mismatch_keys)))),
+                 local_rank=local_rank)
+    logging_rank('Loading from weights: {}.'.format(weights_path), local_rank=local_rank)
+```
+
+## torch.from_numpy
+
+https://github.com/soeaver/Parsing-R-CNN/blob/master/rcnn/modeling/model_builder.py#L28
+
+```python
+torch.from_numpy
+```
+
+## p.requires_grad
+
+https://github.com/soeaver/Parsing-R-CNN/blob/master/rcnn/modeling/model_builder.py#L73
 
