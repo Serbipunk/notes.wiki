@@ -25,8 +25,22 @@ n.
 A budget deficiency of $96 billion.
 960亿美元的预算赤字。
 
-------
-
-
 [变形]
 复数：deficiencies
+
+
+---------
+
+endorse
+
+支持常用释义
+英 [ɪnˈdɔːs]美 [ɪnˈdɔːrs]
+v.
+赞同;支持;认可;在(支票;汇票)背面签字;背书;在上登记违章记录;命令黑人离开城区;为…做广告;批注
+[例句]
+C:Yes,we'll call you .Will you please endorse the check on the back ?
+职员：是的，我们会给您打电话的，请您在支票的后面签个字，好吗？
+
+[变形]
+过去分词：endorsed现在分词：endorsing过去式：endorsed
+第三人称单数：endorses
