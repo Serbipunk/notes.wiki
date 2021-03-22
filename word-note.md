@@ -44,3 +44,42 @@ C:Yes,we'll call you .Will you please endorse the check on the back ?
 [变形]
 过去分词：endorsed现在分词：endorsing过去式：endorsed
 第三人称单数：endorses
+
+---------
+
+
+scarf
+
+围巾
+
+英 [skɑːf]
+
+美 [skɑːrf]
+
+n.
+    头巾; 围巾; 披肩; 斜面; 斜嵌槽; 鲸脂的切口
+
+v.
+    嵌接; 斜接; 切割(鲸)脂; 狼吞虎咽地吃
+
+
+---------
+
+
+
+
+torso
+英 [ˈtɔːsəʊ]
+美 [ˈtɔrsoʊ]
+
+n.
+    人体躯干;躯干雕塑;未完成(或残缺)的东西;未竟之作
+
+[例句]
+
+    The Requiem torso was preceded by the cantata.
+
+    在不完整的安魂曲之前先唱大合唱。
+
+[变形]
+    复数：torsos
