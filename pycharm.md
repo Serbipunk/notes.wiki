@@ -16,3 +16,10 @@ Interpreter Paths: select "plus" icon
 ![im](https://i.stack.imgur.com/4KCTQ.png)
 
 https://stackoverflow.com/questions/48947494/add-directory-to-python-path-in-pycharm
+
+
+## code format
+
+https://www.jetbrains.com/help/pycharm/reformat-and-rearrange-code.html
+
+`Ctrl+Alt+L`
