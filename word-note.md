@@ -83,3 +83,15 @@ n.
 
 [变形]
     复数：torsos
+
+
+--------------
+
+singlet
+
+英 [ˈsɪŋɡlɪt]美 [ˈsɪŋɡlət]
+n.
+汗衫;背心;单(谱)线;零自旋(核)能极;单态
+[例句]
+In addition, the singlet oxygen quantum yield ofp-HPcZn-SiO2 was higher than that ofp-HPcZn.
+与未包裹酞菁的在水溶液中相比，该纳米粒的单线态氧量子产率得到了明显提高。
