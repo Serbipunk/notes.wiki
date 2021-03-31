@@ -3,3 +3,10 @@
 https://askubuntu.com/questions/48158/chinese-encoding-in-names-of-compressed-files-in-zip
 
 `unzip -O cp936 xxx.zip`
+
+
+## large file
+
+`jar xvf ***.zip`
+
+https://askubuntu.com/a/1280470/1175143
