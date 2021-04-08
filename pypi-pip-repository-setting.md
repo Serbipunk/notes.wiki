@@ -59,3 +59,9 @@ https://pip.pypa.io/en/stable/news/
 ## uninstall
 
 https://www.activestate.com/resources/quick-reads/how-to-uninstall-python-packages/
+
+## pip install package without update all-dependencies
+
+`--no-deps`
+
+https://discuss.pytorch.org/t/how-to-upgrade-torchvision-without-upgrading-torch/63090
