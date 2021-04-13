@@ -95,3 +95,16 @@ n.
 [例句]
 In addition, the singlet oxygen quantum yield ofp-HPcZn-SiO2 was higher than that ofp-HPcZn.
 与未包裹酞菁的在水溶液中相比，该纳米粒的单线态氧量子产率得到了明显提高。
+
+
+---------
+
+proposition
+论点常用释义
+英 [ˌprɒpəˈzɪʃn]美 [ˌprɑːpəˈzɪʃn]
+n.
+陈述; 主张; 论点; 提议; 建议; 提案; 可能成功的计划; 议案; 求欢
+v.
+向…提出性要求; 求欢; 向…提议
+
+
