@@ -108,3 +108,45 @@ v.
 向…提出性要求; 求欢; 向…提议
 
 
+------
+
+strand
+缕常用释义
+英 [strænd]美 [strænd]
+v.
+使…搁浅; 将…困在某处; 使无法脱身
+n.
+海滨; 海滩; 湖滨; 河岸; 股; 缕; 绞; 一串珠子; 一个组成部分
+[例句]
+A heron glided to rest on a pebbly strand.
+一只鹭轻轻地掠过天空,落在布满鹅卵石的岸边休息。
+
+
+--------
+
+mainstay
+支柱常用释义
+英 [ˈmeɪnsteɪ]美 [ˈmeɪnsteɪ]
+n.
+主桅支索; 支柱; 主要依靠; 主要资源
+[例句]
+Geometric abstraction has been a mainstay in her work.
+她作品的主体是几何抽象。
+
+
+--------
+
+matte_搜狗翻译
+matte
+锍常用释义
+英 [mat]美 [mæt]
+n.
+锍; 遮片; 无光泽颜色; 哑光漆; 无光泽涂层; 衬底; 镶边
+adj.
+无光的; 哑光的
+v.
+使…无光泽
+[例句]
+Many wooden boxes are painted, and you can pick glossy ink or matte ink.
+很多木盒都是油漆的，您可以用亮光漆和哑光漆。
+
