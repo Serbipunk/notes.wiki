@@ -150,3 +150,17 @@ v.
 Many wooden boxes are painted, and you can pick glossy ink or matte ink.
 很多木盒都是油漆的，您可以用亮光漆和哑光漆。
 
+----------
+
+dialect
+方言常用释义
+英 [ˈdaɪəlekt]
+美 [ˈdaɪəlekt]
+
+n.
+    方言; 土话; 特有用语 
+
+[例句]
+    This novel is written in the dialect of Trinidad.
+
+    这部小说是用特立尼达岛方言写成的。
