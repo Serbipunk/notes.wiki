@@ -231,3 +231,36 @@ There's a discrepancy between your account and his.
 
 --------------
 
+enquiry
+询问常用释义
+英 [ɪnˈkwaɪəri]美 [ˈɪnkwəri]
+n.
+打听; 询问; 查问; 官方调查
+[例句]
+Some geographers perceive hydrology to be a separate field of scientific enquiry.
+有些地理学家将水文学看作科学探索的一个独立领域。
+
+----------------
+
+
+intractable
+棘手的常用释义
+英 [ɪnˈtræktəbl]美 [ɪnˈtræktəbl]
+adj.
+难控制的; 难压制的; 难处理的; 难对付的; 棘手的; 倔强的; 难相处的
+[例句]
+Controlling it is not the impossible, intractable challenge that many believe it to be.
+管控城市暴力并非像很多人认为的那样，是一个不可能且棘手的挑战。
+
+------------
+
+ratter
+英 [ˈratə]美 [ˈrædər]
+n.
+狗等捕鼠动物
+-------------
+
+
+
+
+
