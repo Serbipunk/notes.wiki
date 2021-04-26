@@ -180,3 +180,40 @@ n.
 
     国家最低工资仍是政策的基础。
 
+
+---------
+
+diosyncrasies
+癖好常用释义
+英 [ˌɪdi:əʊˈsɪŋkrəsi:z]
+美 [ˌɪdi:əʊˈsɪŋkrəsi:z]
+
+n.
+    癖好; 习性; (idiosyncrasy的复数) 
+
+[例句]
+    One of his little idiosyncrasies was always preferring to be in the car first.
+
+    他的小癖好之一就是总喜欢第一个上车。
+
+
+--------------------
+
+remedies
+
+    补救
+
+[例句]
+
+Combination remedies contain painkiller, decongestant, and cough soother.
+
+组合药方包含了止痛药,减充血剂和镇咳药。
+
+[网络]
+
+exhaustion of local remedies 尽当地救济；用尽当地救济原则
+
+the exhaustion of local remedies 国家罪行的概念；条款还涉及了国际法上最为复杂和最有争议的一些专题
+
+natural remedies 自然疗法；天然药物
+
