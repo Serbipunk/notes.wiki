@@ -164,3 +164,19 @@ n.
     This novel is written in the dialect of Trinidad.
 
     这部小说是用特立尼达岛方言写成的。
+
+------------
+
+cornerstone
+基石常用释义
+英 [ˈkɔːnəstəʊn]
+美 [ˈkɔːrnərstoʊn]
+
+n.
+    隅石; 墙角石; 基石; 基础; 支柱 
+
+[例句]
+    A national minimum wage remained the cornerstone of policy.
+
+    国家最低工资仍是政策的基础。
+
