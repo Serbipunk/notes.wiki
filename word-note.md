@@ -217,3 +217,17 @@ the exhaustion of local remedies 国家罪行的概念；条款还涉及了国�
 
 natural remedies 自然疗法；天然药物
 
+---------------
+
+discrepancy
+差异常用释义
+英 [dɪsˈkrepənsi]美 [dɪsˈkrepənsi]
+n.
+悬殊; 迥异; 差异; 不符
+[例句]
+There's a discrepancy between your account and his.
+你的描述和他的大相径庭。
+
+
+--------------
+
