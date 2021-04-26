@@ -260,6 +260,20 @@ n.
 狗等捕鼠动物
 -------------
 
+projectile
+英 [prə(ʊ)ˈdʒɛktʌɪl]美 [prəˈdʒɛktl]
+n.
+导弹; 炮弹; 子弹; 抛射物; 发射物
+adj.
+可抛射物体的; 用火力推进的
+[例句]
+You have a projectile which just moves ballistically.
+航天器会按照预定轨道飞行。
+
+---------
+
+
+
 
 
 
