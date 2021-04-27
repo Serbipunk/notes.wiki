@@ -72,3 +72,16 @@ https://stackoverflow.com/questions/67699/how-to-clone-all-remote-branches-in-gi
 ```
 
 ```
+
+
+## git view change history of a file
+
+https://stackoverflow.com/questions/278192/view-the-change-history-of-a-file-using-git-versioning
+
+```
+gitk [filename]
+
+or 
+
+gitk --follow [filename]
+```
