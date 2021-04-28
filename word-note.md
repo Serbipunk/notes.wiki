@@ -272,6 +272,18 @@ You have a projectile which just moves ballistically.
 
 ---------
 
+hamper
+阻碍常用释义
+英 [ˈhæmpə]美 [ˈhæmpər]
+n.
+有盖大篮; 有盖食品篮; 必要而又碍手碍脚的船具; 障碍船具; 带盖洗衣篮; 礼盒
+v.
+妨碍; 阻碍
+[例句]
+The lobby is trying to hamper the policy of the US government.
+院外集团企图牵制美国政府的政策。
+
+
 
 
 
