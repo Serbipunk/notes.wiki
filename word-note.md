@@ -283,6 +283,38 @@ v.
 The lobby is trying to hamper the policy of the US government.
 院外集团企图牵制美国政府的政策。
 
+----------
+
+emancipate
+解放常用释义
+英 [ɪˈmænsɪpeɪt]
+美 [ɪˈmænsɪpeɪt]
+
+v.
+    解放; 使不受(法律、社会或政治的)束缚; 使…摆脱父亲(或家长)的威权; 使摆脱奴役 
+
+[例句]
+    We must emancipate our minds, seek truth from facts and unite as one in looking forward.
+
+    我们要解放思想，实事求是，团结一致向前看。
+
+----------
+
+serf
+农奴常用释义
+英 [səːf]
+美 [sərf]
+
+n.
+    农奴 
+
+[例句]
+    He died of ill-treatment at the hands of the serf owner.
+
+    他在农奴主手里被虐待致死。
+
+--------
+
 
 
 
