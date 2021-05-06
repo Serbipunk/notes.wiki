@@ -315,7 +315,12 @@ n.
 
 --------
 
-
+eature
+[网络释义]
+eature
+特征
+f eature image
+特征图像
 
 
 
