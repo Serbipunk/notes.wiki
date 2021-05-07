@@ -324,6 +324,35 @@ f eature image
 
 
 
+---------
+
+decimate
+英 [ˈdɛsɪmeɪt]
+美 [ˈdɛsəˌmeɪt]
+
+v.
+    大批杀死; 大量毁灭; 大批清除; 抽杀…十分之一的人; 大大削弱; 使…严重失效 
+
+[例句]
+    An object 140 meters or bigger could decimate a medium-sized country.
+
+    一个140米宽或更大的物体能够摧毁一座中型城市。
+
+[变形]
+    过去分词：decimated 现在分词：decimating 过去式：decimated 
+    第三人称单数：decimates 
+
+
+-------
+
+cartographic
+
+制图的
+
+-------------
+
+
+
 
 
 
