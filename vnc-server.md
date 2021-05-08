@@ -7,6 +7,12 @@ apt install gdm
 startx
 ```
 
+## 启动命令
+
+`tightvncserver :1`
+
+
+## 配置文件
 
 ```
 baimr@ubuntu:~$ cat ~/.vnc/xstartup
