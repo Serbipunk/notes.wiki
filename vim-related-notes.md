@@ -124,3 +124,7 @@ set hlsearch
 # search current word
 
 `ctrl + #`
+
+# command pipe out vim
+
+`cmd | vim -`
