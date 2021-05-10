@@ -352,6 +352,18 @@ cartographic
 -------------
 
 
+retain
+保持常用释义
+英 [rɪˈteɪn]美 [rɪˈteɪn]
+v.
+保持; 保留; 记住; 保持不变; 挡住; 继续雇用; 吸收并保留; 拦住; 付定金聘定
+[例句]
+I proposed that the government should retain a 51 per cent stake in the company.
+我提出政府应当在该公司保留51%的股份。
+
+-----------
+
+
 
 
 
