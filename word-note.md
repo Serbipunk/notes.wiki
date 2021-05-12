@@ -376,6 +376,19 @@ The upsert iterator is the one that performs the actual updates or inserts and d
 
 -------------
 
+vulnerabilities
+脆弱性常用释义
+英 [ˌvʌlnərəˈbɪlɪtiz]
+美 [ˌvʌlnərəˈbɪlɪtiz]
+
+n.
+    脆弱点; 脆弱性; (vulnerability的复数) 
+
+[例句]
+    And I saw how splendor can illuminate even the most abject vulnerabilities.
+
+    我看到光彩如何照亮最不幸的脆弱之处。
+
 
 
 
