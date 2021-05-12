@@ -364,6 +364,22 @@ I proposed that the government should retain a 51 per cent stake in the company.
 -----------
 
 
+upsert
+
+    更新插入
+
+[例句]
+
+The upsert iterator is the one that performs the actual updates or inserts and deletes.
+
+迭代器 upsert 执行实际的更新或者插入及删除操作。
+
+-------------
+
+
+
+
+
 
 
 
