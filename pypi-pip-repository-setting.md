@@ -65,3 +65,15 @@ https://www.activestate.com/resources/quick-reads/how-to-uninstall-python-packag
 `--no-deps`
 
 https://discuss.pytorch.org/t/how-to-upgrade-torchvision-without-upgrading-torch/63090
+
+-------------
+
+pip国内的一些镜像
+
+  阿里云 http://mirrors.aliyun.com/pypi/simple/ 
+  中国科技大学 https://pypi.mirrors.ustc.edu.cn/simple/ 
+  清华大学 https://pypi.tuna.tsinghua.edu.cn/simple/ 
+  中国科学技术大学 http://pypi.mirrors.ustc.edu.cn/simple/
+
+
+https://blog.csdn.net/lzhdlw/article/details/84176613
