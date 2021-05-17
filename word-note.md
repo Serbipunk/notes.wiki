@@ -389,6 +389,20 @@ n.
 
     我看到光彩如何照亮最不幸的脆弱之处。
 
+------------
+
+symbolically
+象征性地常用释义
+英 [sɪmˈbɒlɪkəli]
+美 [sɪmˈbɑːlɪkəli]
+
+adv.
+    象征性地 
+
+[例句]
+    Symbolically, the difference of sex is a divide.
+
+    就象征性而言,性别差异就是一道分界线。
 
 
 
