@@ -423,6 +423,44 @@ v.
 
 
 
+ethical 道德的
+
+crow
+乌鸦
+
+dissuasive
+英 [dɪ'sweɪsɪv]
+美 [dɪ'sweɪsɪv]
+
+adj.
+    劝诫的; 劝阻的 
+
+
+
+deterrent
+威慑力量常用释义
+英 [dɪˈterənt]
+美 [dɪˈtɜːrənt]
+
+n.
+    威慑力量; 吓阻力量; 制止力量; 威慑物; 核威慑 
+
+
+pervert
+英 [pəˈvɜːt , ˈpɜːvɜːt]
+美 [pərˈvɜːrt , ˈpɜːrvɜːrt]
+
+v.
+    使错乱; 使反常; 歪曲; 曲解; 误用; 滥用; 颠倒; 使走上邪路; 使堕落; 使变坏 
+
+n.
+    性欲反常者; 性倒错者; 性变态者 
+
+[例句]
+    They were cleared of conspiracy to pervert the course of justice.
+
+    他们密谋扰乱司法程序的嫌疑被洗清了。
+
 
 
 
