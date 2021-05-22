@@ -461,6 +461,17 @@ n.
 
     他们密谋扰乱司法程序的嫌疑被洗清了。
 
+bulky
+英 [ˈbʌlki]
+美 [ˈbʌlki]
+
+adj.
+    大的; 容量大的; 体积大的; 大块头的 
+
+[例句]
+    The bed is too cumbersome/bulky to move.
+
+    这床太笨了，搬不动。
 
 
 
