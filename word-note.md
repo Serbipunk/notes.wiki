@@ -475,3 +475,15 @@ adj.
 
 
 
+concession
+让步常用释义
+英 [kənˈseʃn]
+美 [kənˈseʃn]
+
+n.
+    让步; 让予物; 给予物; 优惠折扣; 特许权; 给予; 认可; 让出; 准予; 认可的表示 
+
+[例句]
+    Her only concession to fashion was her ornate silver ring.
+
+    她唯一迎合时尚之处是她那枚华丽的银戒。
