@@ -1,5 +1,9 @@
 # CMake cheatsheet
 
+## builtin variables
+
+https://cmake.org/cmake/help/latest/manual/cmake-variables.7.html
+
 ## cmake-variables
 
 https://cmake.org/cmake/help/latest/manual/cmake-variables.7.html
