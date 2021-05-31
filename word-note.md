@@ -487,3 +487,24 @@ n.
     Her only concession to fashion was her ornate silver ring.
 
     她唯一迎合时尚之处是她那枚华丽的银戒。
+
+
+----------
+
+eight directions: vertical    horizontal     two diagonal direction
+
+diagonal
+对角线常用释义
+英 [daɪˈæɡənl]
+美 [daɪˈæɡənl]
+
+adj.
+    对角线的; 斜线的; 斜的 
+
+n.
+    对角线; 斜线; 矩阵对角线元素 
+
+[例句]
+    Make a valley fold along the diagonal as shown.
+
+    对折之后再打开。
