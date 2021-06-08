@@ -1,3 +1,5 @@
+## install
+
 https://pip.pypa.io/en/stable/installing/
 
 ```
@@ -24,3 +26,6 @@ https://bugs.python.org/issue30090
 
 
 
+## jupyter-notebook
+
+`pip install jupyterlab`
