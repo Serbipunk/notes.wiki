@@ -508,3 +508,21 @@ n.
     Make a valley fold along the diagonal as shown.
 
     对折之后再打开。
+
+
+-----------
+
+
+vanquish
+征服常用释义
+英 [ˈvæŋkwɪʃ]
+美 [ˈvæŋkwɪʃ]
+
+v.
+    征服; 击败 
+
+[例句]
+    DON:And if that's true, it would explain why guys are so drawn to video games about war and sports, where the object is to vanquish your opponent and conquer territory.
+
+    唐:如果这是真的,这就能解释为什么男人对于战争和运动类的电子游戏像着了魔一样,因为它们的目的在于击垮你的对手及征服领土。
+
