@@ -535,3 +535,20 @@ propagation
 
 n.
     增殖; 繁殖; 传播; 宣传; 遗传; 蔓延 
+
+---------------
+
+articulation
+关节常用释义
+英 [ɑːˌtɪkjuˈleɪʃn]美 [ɑːrˌtɪkjuˈleɪʃn]
+n.
+表达; 连接; 关节; 清晰无误的发音; 演奏连续音符的清晰度; 发音
+[例句]
+It would involve the articulation of a theory of the just war.
+这将牵涉到如何表达正义战争的理论。
+
+
+
+
+
+
