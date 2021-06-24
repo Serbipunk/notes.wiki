@@ -547,6 +547,64 @@ n.
 It would involve the articulation of a theory of the just war.
 这将牵涉到如何表达正义战争的理论。
 
+----------
+
+reiterate
+重申常用释义
+英 [riˈɪtəreɪt]
+美 [riˈɪtəreɪt]
+
+v.
+    重申; 反复讲 
+
+[变形]
+    过去分词：reiterated 现在分词：reiterating 过去式：reiterated 
+    第三人称单数：reiterates 
+
+
+------------
+
+formalize
+英 [ˈfɔːm(ə)lʌɪz]
+美 [ˈfɔrməˌlaɪz]
+
+v.
+    使正式化; 给予…合法(或正式)地位; 使成形; 使具有一定结构 
+
+[例句]
+    We became able to formalize our thoughts.
+
+    我们已能使自己的思想成形。
+
+[变形]
+    过去分词：formalized 现在分词：formalizing 过去式：formalized 
+    第三人称单数：formalizes 
+
+writing is a way to formalize your thinking
+
+
+interpolant  插值函数
+
+
+
+reciprocal
+互惠的常用释义
+英 [rɪˈsɪprəkl]
+美 [rɪˈsɪprəkl]
+
+adj.
+    回报的; 报答的; 答谢的; 互惠的; 对等的; 相互补偿的; 反向的; 倒数的; 互反的; 互逆的 
+
+n.
+    倒数; 乘法逆元素; 反身代词; 相互动词 
+
+[例句]
+    The treaty is a bilateral commitment with reciprocal rights and duties.
+
+    该条约是一个带有对等权利和义务的双边承诺。
+
+
+
 
 
 
