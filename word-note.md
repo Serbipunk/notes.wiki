@@ -606,6 +606,95 @@ n.
 
 
 
+providence
+天佑常用释义
+英 [ˈprɒvɪdəns]
+美 [ˈprɑːvɪdəns]
+
+n.
+    天佑; 天道; 天意; 天命; (Providence)普罗维登斯 
+
+[例句]
+    They found their trust in divine providence to be a source of comfort.
+
+    他们发现对天道的信仰是抚慰心灵的一种源泉。
+
+
+scatters
+分散常用释义
+英 [ˈskætə]
+美 [ˈskætər]
+
+vi.
+    分散 
+
+n.
+    散播 
+
+[例句]
+    So, it copies itself and scatters the templates through the ocean. So the information spreads.
+
+    所以它自我拷贝，同时把模板扩散到海洋中。因此信息也传递开了。
+
+
+
+adversary
+对手常用释义
+英 [ˈædvəsəri]
+美 [ˈædvərseri]
+
+n.
+    对手; 敌手; 魔鬼; 撒旦; 恶棍 
+
+adj.
+    同ADVERSARIAL 
+
+[例句]
+    Davis beat his old adversary in the quarter-finals.
+
+    戴维斯在1/4决赛中击败了老对手。
+
+Imago Dei ("image of God")
+
+
+pinprick
+英 [ˈpɪnprɪk]
+美 [ˈpɪnˌprɪk]
+
+n.
+    刺; 扎; 小烦恼; 小刺激 
+
+excerpt
+摘录常用释义
+英 [ˈeksɜːpt]
+美 [ˈeksɜːrpt]
+
+n.
+    摘录; 节选; 选段 
+
+v.
+    摘录; 节选; 引用; 摘自; 从…中摘录 
+
+[例句]
+    Or you can go to the Random House website where there is this excerpt.
+
+    你也可以去兰登书屋网站找到这段节选，
+
+deliverance
+解救常用释义
+英 [dɪˈlɪv(ə)r(ə)ns]
+美 [dəˈlɪv(ə)rəns]
+
+n.
+    解救; 释放; 正式意见; 判决 
+
+[例句]
+    And the Cross, symbol of the deliverance from suffering, now became the legions' battle emblem.
+
+    而十字架这苦难中的拯救标志被作为战争标志，由人们扛着行进在军团的前列。
+
+
+
 
 
 
