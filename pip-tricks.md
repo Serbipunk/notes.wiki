@@ -29,3 +29,22 @@ https://bugs.python.org/issue30090
 ## jupyter-notebook
 
 `pip install jupyterlab`
+
+
+## pip command list
+
+* install                     Install packages.
+* download                    Download packages.  下载whl？
+* uninstall                   Uninstall packages.
+* freeze                      Output installed packages in requirements format.  输出？
+* list                        List installed packages.  已有
+* show                        Show information about installed packages.  已装
+* check                       Verify installed packages have compatible dependencies.  是否满足安装
+* config                      Manage local and global configuration.   本文件夹、全局配置
+* search                      Search PyPI for packages.    查找远程源
+* cache                       Inspect and manage pip's wheel cache.  检查并pip
+* wheel                       Build wheels from your requirements.  从你的requrements中构建wheels
+* hash                        Compute hashes of package archives.  计算包的摘要值
+* completion                  A helper command used for command completion.  自动补全？
+* debug                       Show information useful for debugging.  打开debugging的信息
+* help                        Show help for commands.  
