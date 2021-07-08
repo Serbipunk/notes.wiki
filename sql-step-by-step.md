@@ -29,3 +29,7 @@ https://stackoverflow.com/questions/515039/use-or-like-to-compare-strings-in-sql
 WHERE `create_time` BETWEEN "2020-06-10" AND "2020-06-12"
 ```
 
+## count
+
+`SELECT COUNT(*) FROM fitting_room1.body_measurement_userbodydetail`
+
