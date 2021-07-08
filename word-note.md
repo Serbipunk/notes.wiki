@@ -696,6 +696,29 @@ n.
 
 
 
+affiliated
+加入常用释义
+英 [əˈfɪlieɪtɪd]
+美 [əˈfɪlieɪtɪd]
+
+adj.
+    有关连的; 附属的; 隶属的; 为……工作的 
+
+vt.
+    接纳; 使隶属于; 使紧密联系; 溯源; 收为养子; (affiliate的过去式和过去分词) 
+
+vi.
+    发生联系; 加入; 同……一起 
+
+[例句]
+    A non-political union, not affiliated to any party.
+
+    一非政治联盟,不隶属于任何党派。
+
+[变形]
+    过去分词：affiliated 现在分词：affiliating 过去式：affiliated 
+    第三人称单数：affiliates 
+
 
 
 
