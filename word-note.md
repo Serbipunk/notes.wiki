@@ -737,6 +737,22 @@ help_outline
 
     introspection
 
+------------
+
+
+liberally
+大方地常用释义
+英 [ˈlɪbərəli]
+美 [ˈlɪbərəli]
+
+adv.
+    大方地; 公平地; 自由地; 充足地; 思想开明的; 大量地 
+
+[例句]
+    His conversation is seasoned liberally with exclamation points and punch lines.
+
+    他的谈话不加限制地用惊呼和妙语增加趣味。
+
 
 
 
