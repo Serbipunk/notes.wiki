@@ -719,6 +719,25 @@ vi.
     过去分词：affiliated 现在分词：affiliating 过去式：affiliated 
     第三人称单数：affiliates 
 
+----------------
+
+introspection 的翻译
+词性	翻译	反向翻译	频率
+help_outline
+名词
+	
+内省
+	
+
+    introspection, self-examination
+
+	
+自我检查
+	
+
+    introspection
+
+
 
 
 
