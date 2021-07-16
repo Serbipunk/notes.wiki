@@ -769,7 +769,7 @@ adj.
     他从文件盒里拿起各种各样的文件。
 
 
-
+barycentric [bæriˈsentrɪk] adj. 重心的 网络释义 专业释义 重心的 ... bartlettforce巴特列特力 barycentric 重心的 barycentriccoordinates质心坐
 
 
 
