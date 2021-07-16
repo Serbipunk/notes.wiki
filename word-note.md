@@ -755,5 +755,22 @@ adv.
 
 
 
+miscellaneous
+各种各样的常用释义
+英 [ˌmɪsəˈleɪniəs]
+美 [ˌmɪsəˈleɪniəs]
+
+adj.
+    混杂的; 各种各样的; 各色各样的; 成分混杂的 
+
+[例句]
+    He picked up the miscellaneous papers in the tray.
+
+    他从文件盒里拿起各种各样的文件。
+
+
+
+
+
 
 
