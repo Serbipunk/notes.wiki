@@ -1,3 +1,8 @@
+SMPL workshop 2021: 
+
+https://smpl-made-simple.is.tue.mpg.de/
+
+
 网格变形（局部变形）
 
 微分
