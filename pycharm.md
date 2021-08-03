@@ -17,6 +17,12 @@ Interpreter Paths: select "plus" icon
 
 https://stackoverflow.com/questions/48947494/add-directory-to-python-path-in-pycharm
 
+## set project src dir
+
+`Settings > Project > Project Structure`
+
+https://stackoverflow.com/questions/34304044/pycharm-current-working-directory
+
 
 ## code format
 
