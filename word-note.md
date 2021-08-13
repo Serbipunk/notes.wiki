@@ -787,3 +787,66 @@ n.
     计算机网络结构。
 
 
+
+myriad
+无数常用释义
+英 [ˈmɪriəd]
+美 [ˈmɪriəd]
+
+n.
+    无数; 极大数量; 一万 
+
+adj.
+    无数的; 数量极大的; 包罗万象的; 含有无数组成部分的; 包括极多方面的 
+
+[例句]
+    he gazed at the myriad lights of the city.
+
+    他凝眸眺望着城市的万家灯火。
+
+
+
+
+
+
+grind
+磨常用释义
+英 [ɡraɪnd]
+美 [ɡraɪnd]
+
+v.
+    磨碎; 碾碎; 刺耳地摩擦; 扭摆臀部; 打磨; 磨光; 磨快; 磨; 碾; 摇动(碾磨机等机器的)手柄操作 
+
+n.
+    摩擦; 碾磨; 扭臀动作; 苦差事; 单调的事; 磨碎颗粒的大小; 磨细程度; 性交; 过度勤奋的学生; 小型教学班 
+
+[例句]
+    mother preferred to grind up the rice prior to boiling.
+
+    妈妈喜欢把米磨碎后再煮。
+
+
+halt
+停止常用释义
+英 [hɔːlt]
+美 [hɔːlt]
+
+v.
+    使突然停止; 突然停止; 跛行; 停止行进 
+
+n.
+    暂停; 停止; 中止; 小站 
+
+adj.
+    跛的; 瘸的 
+
+[例句]
+    use an ice axe to halt a slide on ice and snow.
+
+    用冰镐止住在冰雪上的滑动。
+
+
+
+
+
+
