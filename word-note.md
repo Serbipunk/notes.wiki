@@ -773,4 +773,17 @@ barycentric [bæriˈsentrɪk] adj. 重心的 网络释义 专业释义 重心的
 
 
 
+topology
+拓扑学常用释义
+英 [təˈpɒlədʒi]
+美 [təˈpɑlədʒi]
+
+n.
+    拓扑学; 结构; 构造; 拓扑 
+
+[例句]
+    the topology of a computer network.
+
+    计算机网络结构。
+
 
