@@ -846,6 +846,20 @@ adj.
     用冰镐止住在冰雪上的滑动。
 
 
+stale
+英 [steɪl]
+美 [steɪl]
+
+adj.
+    不新鲜的; 走味的; 变硬的; 发霉的; 干的; 陈旧的; 不再有趣的; 不再有激情的; 疲软的; 失去创造力的 
+
+v.
+    不新鲜; 走味; 陈旧; 撒尿 
+
+[例句]
+    A miasma of stale alcohol hung around him like marsh gas.
+
+    他周身是一股沼气似的走味酒气。
 
 
 
