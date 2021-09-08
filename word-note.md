@@ -862,5 +862,17 @@ v.
     他周身是一股沼气似的走味酒气。
 
 
+isometric
+英 [ʌɪsə(ʊ)ˈmɛtrɪk]
+美 [ˌaɪsəˈmɛtrɪk]
+
+adj.
+    等体积的; 等容积的; 等长收缩肌肉的; 等角投影的; 形状不变的 
+
+[例句]
+    A mathematician would say that a flat sheet is isometric to a cylinder.
+
+    数学家可能会说薄片就是个等距的圆筒。
+
 
 
