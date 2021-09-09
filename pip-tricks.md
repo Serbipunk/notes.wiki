@@ -48,3 +48,9 @@ https://bugs.python.org/issue30090
 * completion                  A helper command used for command completion.  自动补全？
 * debug                       Show information useful for debugging.  打开debugging的信息
 * help                        Show help for commands.  
+
+## py 27 install opencv
+
+`pip2 install opencv-python==4.2.0.32`
+
+https://stackoverflow.com/a/63355706
