@@ -1,3 +1,6 @@
+common location:
+`/usr/share/applications`
+
 ```
 [Desktop Entry]
 Comment=Eclipse
