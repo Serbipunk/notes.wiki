@@ -1,3 +1,5 @@
+https://medium.com/macoclock/enabling-ntfs-write-in-macos-10-15-catalina-the-open-source-way-a5fd0d1cb32e
+
 ```
   376  export http_proxy=http://127.0.0.1:4780
   377  export https_proxy=$http_proxy
