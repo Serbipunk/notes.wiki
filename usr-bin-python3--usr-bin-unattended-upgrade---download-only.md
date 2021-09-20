@@ -19,3 +19,12 @@ The files in /etc/apt/apt.conf.d/ are evaluated in lexicographical order with ea
 
 
 https://linuxhint.com/enable-disable-unattended-upgrades-ubuntu/
+
+https://ostechnix.com/how-to-disable-unattended-upgrades-on-ubuntu/
+```
+$ sudo dpkg-reconfigure unattended-upgrades
+
+$ sudo apt remove unattended-upgrades
+
+$ sudo apt update
+```
