@@ -85,3 +85,10 @@ or
 
 gitk --follow [filename]
 ```
+
+
+## SOCKS4: Failed receiving connect request ack: Failure when receiving data from the peer
+
+`git config --global http.proxy "socks5://127.0.0.1:7891"`
+
+https://blog.csdn.net/baidu_36482169/article/details/82818490
