@@ -92,3 +92,13 @@ gitk --follow [filename]
 `git config --global http.proxy "socks5://127.0.0.1:7891"`
 
 https://blog.csdn.net/baidu_36482169/article/details/82818490
+
+
+
+
+## 自动化部署相关
+
+`git diff --name-only HEAD..b7b8d042`
+
+https://www.cyberithub.com/3-best-ways-to-list-all-the-changed-files-after-git-commit/
+
