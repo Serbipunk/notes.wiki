@@ -29,3 +29,5 @@ https://v2ex.com/t/379440
 https://stackoverflow.com/questions/7798103/how-to-enable-scrolling-in-tmux-panels-with-mouse-wheel
 
 `set -g mouse on`
+
+`:setw -g mouse`
