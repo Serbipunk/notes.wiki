@@ -31,3 +31,9 @@ https://stackoverflow.com/questions/7798103/how-to-enable-scrolling-in-tmux-pane
 `set -g mouse on`
 
 `:setw -g mouse`
+
+`setw -g mouse off`
+
+mouse selection
+
+https://superuser.com/questions/505737/tmux-any-way-to-enable-scrolling-but-not-selection
