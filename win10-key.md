@@ -1,0 +1,1 @@
+https://www.groovypost.com/howto/find-your-windows-10-product-key/
