@@ -1,3 +1,24 @@
+## color setting
+
+https://stackoverflow.com/a/63338866
+
+```python
+import logging
+import colorlog
+
+logger = logging.getLogger('')
+logger.setLevel(logging.DEBUG)
+
+sh = logging.StreamHandler(sys.stdout)
+sh.setFormatter(colorlog.ColoredFormatter('%(log_color)s [%(asctime)s] %(levelname)s [%(filename)s.%(funcName)s:%(lineno)d] %(message)s', datefmt='%a, %d %b %Y %H:%M:%S'))
+logger.addHandler(sh)
+
+# fh = logging.FileHandler('my_log_info.log')
+# fh.setFormatter(logging.Formatter('[%(asctime)s] %(levelname)s [%(filename)s.%(funcName)s:%(lineno)d] %(message)s', datefmt='%a, %d %b %Y %H:%M:%S'))
+# logger.addHandler(fh)
+```
+
+
 ## reference 
 
 [cnblogs chs tutorial](https://www.cnblogs.com/liujiacai/p/7804848.html)
