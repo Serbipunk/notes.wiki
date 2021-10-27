@@ -17,13 +17,17 @@ logger.addHandler(sh)
 # fh.setFormatter(logging.Formatter('[%(asctime)s] %(levelname)s [%(filename)s.%(funcName)s:%(lineno)d] %(message)s', datefmt='%a, %d %b %Y %H:%M:%S'))
 # logger.addHandler(fh)
 ```
+![](https://i.stack.imgur.com/edeFh.png)
 
+问题：会出2行log。。。
 
 ## reference 
 
 [cnblogs chs tutorial](https://www.cnblogs.com/liujiacai/p/7804848.html)
 
-stdout setting
+stdout setting  
+
+https://stackoverflow.com/a/14058475
 
 ```python
 logger = logging.getLogger()
