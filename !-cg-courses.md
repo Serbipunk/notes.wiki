@@ -13,3 +13,7 @@ https://www.cse.wustl.edu/~taoju/cse546/
 ## cvut 布拉格工业大学
 
 https://cw.fel.cvut.cz/b201/courses/cg/lectures/start
+
+## mesh process
+
+https://people.eecs.berkeley.edu/~jrs/mesh/
