@@ -1,3 +1,8 @@
+## RGB color space not permitted on grayscale PNG
+
+https://github.com/ImageMagick/ImageMagick/discussions/2730
+
+
 ## convert 
 
 
