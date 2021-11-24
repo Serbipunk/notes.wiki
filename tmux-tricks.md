@@ -37,3 +37,7 @@ https://stackoverflow.com/questions/7798103/how-to-enable-scrolling-in-tmux-pane
 mouse selection
 
 https://superuser.com/questions/505737/tmux-any-way-to-enable-scrolling-but-not-selection
+
+mouse mode copy:  shift
+
+https://blog.jasonmeridth.com/posts/copying-text-with-mouse-in-tmux/
