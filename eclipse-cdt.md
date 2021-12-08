@@ -1,1 +1,0 @@
-https://www.ibm.com/support/knowledgecenter/SSUFAU_1.0.0/org.eclipse.cdt.doc.user/concepts/cdt_c_over_cdt.htm
