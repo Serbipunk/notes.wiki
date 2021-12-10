@@ -16,7 +16,9 @@ gprof -b ./src/Collocation/ColloWorker
 
 ----
 
-gprof doesn't work
+gprof doesn't work for static library
+
+
 https://stackoverflow.com/a/4959168
 
 
