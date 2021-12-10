@@ -21,6 +21,11 @@ gprof doesn't work for static library
 
 https://stackoverflow.com/a/4959168
 
+```
+In some versions, such as BSD, profiling of shared libraries can be limited because of restrictions of the profil function, which may be implemented as library function or as system call. There were analogous utility in glibc called 'sprof' to profile dynamic libraries
+```
+https://en.wikipedia.org/wiki/Gprof
+
 
 ## sprof
 
