@@ -4,6 +4,9 @@ https://askubuntu.com/questions/48158/chinese-encoding-in-names-of-compressed-fi
 
 `unzip -O cp936 xxx.zip`
 
+## to dir
+
+`unzip -d xxx`
 
 ## large file
 
