@@ -15,6 +15,26 @@ index-url = https://pypi.tuna.tsinghua.edu.cn/simple
 trusted-host = https://pypi.tuna.tsinghua.edu.cn
 ```
 
+## linux
+https://www.jianshu.com/p/ac4df573b9d9
+
+conf file 
+```
+/etc/pip.conf
+~/.pip/pip.conf
+~/.config/pip/pip.conf
+```
+
+```
+[global]
+index-url = http://pypi.douban.com/simple #豆瓣源，可以换成其他的源
+extra-index-url = https://pypi.tuna.tsinghua.edu.cn/simple
+trusted-host = 
+    pypi.douban.com            #添加豆瓣源为可信主机，要不然可能报错
+    pypi.tuna.tsinghua         #清华
+timeout = 120
+```
+
 ## install pip
 
 
