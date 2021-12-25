@@ -91,8 +91,13 @@ gitk --follow [filename]
 
 `git config --global http.proxy "socks5://127.0.0.1:7891"`
 
-https://blog.csdn.net/baidu_36482169/article/details/82818490
+cancel proxy
 
+`git config --global --unset https.proxy`
+
+
+https://blog.csdn.net/baidu_36482169/article/details/82818490
+https://gist.github.com/laispace/666dd7b27e9116faece6
 
 
 
