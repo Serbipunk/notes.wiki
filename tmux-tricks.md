@@ -41,3 +41,9 @@ https://superuser.com/questions/505737/tmux-any-way-to-enable-scrolling-but-not-
 mouse mode copy:  shift
 
 https://blog.jasonmeridth.com/posts/copying-text-with-mouse-in-tmux/
+
+## rename
+
+`ctrl + b, $`
+
+https://superuser.com/questions/428016/how-do-i-rename-a-session-in-tmux
