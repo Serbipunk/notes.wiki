@@ -65,3 +65,19 @@ torch.from_numpy
 
 https://github.com/soeaver/Parsing-R-CNN/blob/master/rcnn/modeling/model_builder.py#L73
 
+
+## pooling
+
+`torch.nn.MaxPool2d()`
+
+dialated pooling
+
+`torch.nn.max_pool2d(data_in, kernel_size=4, stride=2)`
+
+https://blog.csdn.net/m0_46653437/article/details/111475541
+
+
+
+
+
+
