@@ -77,7 +77,25 @@ dialated pooling
 https://blog.csdn.net/m0_46653437/article/details/111475541
 
 
+## affine_grid
 
+```
+affine_grid(theta, size)
+    Generates a 2d flow field, given a batch of affine matrices :attr:`theta`.
+    Generally used in conjunction with :func:`grid_sample` to
+    implement Spatial Transformer Networks.
+    根据2d输入特征，根据theta矩阵，经常和 grid_sample 同时使用
+    
+    Args:
+        theta (Tensor): input batch of affine matrices (:math:`N \times 2 \times 3`)
+        size (torch.Size): the target output image size (:math:`N \times C \times H \times W`).
+            Example: torch.Size((32, 3, 24, 24))
+    
+    Returns:
+        output (Tensor): output Tensor of size (:math:`N \times H \times W \times 2`)
+```
+
+需要看一下源码，这里做了什么～
 
 
 
