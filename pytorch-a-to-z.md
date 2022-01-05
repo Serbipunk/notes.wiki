@@ -98,4 +98,6 @@ affine_grid(theta, size)
 需要看一下源码，这里做了什么～
 
 
+## crossEntropyLoss
 
+https://mathpretty.com/12068.html
