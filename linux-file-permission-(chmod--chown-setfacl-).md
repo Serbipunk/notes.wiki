@@ -1,6 +1,5 @@
+## basic idea
 ```
-
-
 Files and directories in Unix may have three types of permissions: read (r), write (w), and execute (x). Each permission may be on or off for each of three categories of users: the file or directory owner; other people in the same group as the owner; and all others. To change the mode of a file, use the chmod command. The general form is chmod X@Y file1 file2 ...
 
 chmod a-w file (removes all writing permissions)
@@ -22,3 +21,19 @@ x = execute (run) access
 ```
 
 https://askubuntu.com/questions/303593/how-can-i-chmod-777-all-subfolders-of-var-www
+
+
+## to specific user
+
+`setfacl -m u:username:rwx myfolder`
+
+or 
+
+```
+sudo chown username: myfolder
+sudo chmod u+w myfolder
+```
+
+https://askubuntu.com/questions/487527/give-specific-user-permission-to-write-to-a-folder-using-w-notation
+
+
