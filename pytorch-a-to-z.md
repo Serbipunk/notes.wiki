@@ -109,3 +109,7 @@ https://www.cnblogs.com/zi-wang/p/9950917.html
 https://mathpretty.com/12068.html
 
 
+## torch.permute()  and  np.transpose()
+
+https://blog.csdn.net/qq_34806812/article/details/89385831
+
