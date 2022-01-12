@@ -95,7 +95,9 @@ affine_grid(theta, size)
         output (Tensor): output Tensor of size (:math:`N \times H \times W \times 2`)
 ```
 
-需要看一下源码，这里做了什么～
+https://www.cnblogs.com/zi-wang/p/9950917.html
+
+
 
 
 ## crossEntropyLoss
