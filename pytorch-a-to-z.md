@@ -97,9 +97,15 @@ affine_grid(theta, size)
 
 https://www.cnblogs.com/zi-wang/p/9950917.html
 
+大概是对Tensor进行Crop的方法，可在GPU中实现。
 
+* affine_grid -> 生成二维网格。 affine_grid 的输入是仿射矩阵(Nx2x3)和输出Tensor的尺寸(Tensor.Size(NxHxWx2))，输出的是*归一化的*二维网格。
+
+* grid_sample -> 对网格进行双现行采样。 grid_sample函数中将图像*坐标归一化*到[−1,1]，其中0对应-1，width-1对应1。
 
 
 ## crossEntropyLoss
 
 https://mathpretty.com/12068.html
+
+
