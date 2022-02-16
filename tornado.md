@@ -31,3 +31,9 @@ AttributeError: 'StatusHandler' object has no attribute 'async_callback'
 https://stackoverflow.com/a/27469666
 
 看起来是4以后就不支持这种方式了，这本书太太太老了，估计是tornado<4才能可以。
+
+
+## long polling
+
+https://gist.github.com/stevepeak/4520732
+
