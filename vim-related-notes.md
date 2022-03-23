@@ -49,6 +49,9 @@ dumplicate n line
 
 nyy + p n = 1, 2, 3, 4...
 
+## give up change & reload
+
+`:edit!`
 
 ## split
 
