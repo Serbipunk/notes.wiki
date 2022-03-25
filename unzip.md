@@ -13,3 +13,7 @@ https://askubuntu.com/questions/48158/chinese-encoding-in-names-of-compressed-fi
 `jar xvf ***.zip`
 
 https://askubuntu.com/a/1280470/1175143
+
+## zip compress dir
+
+`zip -r xxx.zip ddd`
