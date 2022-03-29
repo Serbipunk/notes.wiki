@@ -3,6 +3,7 @@
 https://stackoverflow.com/a/63338866
 
 ```python
+import sys
 import logging
 import colorlog
 
