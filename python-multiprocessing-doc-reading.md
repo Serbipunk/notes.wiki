@@ -25,6 +25,14 @@ multiprocessing.set_start_method('spawn')
 * 每当需要一个新进程时，父进程就会连接到服务器并请求它分叉一个新进程
 * 分叉服务器进程是单线程的，因此使用 os.fork() 是安全的。没有不必要的资源被继承。
 
+## pool.imap_unordered
+
+```python
+  for i, _ in enumerate(pool.imap_unordered(download_func, video_urls)):  # 值得学这一句
+    sys.stderr.write('\rdownloading %d / %d' % (i + 1, len(video_urls)))
+```
+
+
 ## multiprocessing 支持进程之间的两种通信通道
 
 ### 队列
