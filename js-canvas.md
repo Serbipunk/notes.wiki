@@ -4,6 +4,8 @@ https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/global
 
 https://skia.org/docs/user/api/skblendmode_overview/
 
+example:
+
 ```html
 <html>
 
