@@ -10,6 +10,22 @@ https://www.runoob.com/mysql/mysql-update-query.html
 https://blog.csdn.net/sinat_30397435/article/details/52164127
 
 
+## limit
+
+```
+SELECT expressions
+FROM tables
+[WHERE conditions]
+[ORDER BY expression [ ASC | DESC ]]
+LIMIT number_rows [ OFFSET offset_value ];
+```
+
+LIMIT number_rows
+
+    It specifies a limited number of rows in the result set to be returned based on number_rows. For example, LIMIT 10 would return the first 10 rows matching the SELECT criteria. This is where sort order matters so be sure to use an ORDER BY clause appropriately.
+
+https://www.techonthenet.com/sql/select_limit.php
+
 
 ## list 
 
