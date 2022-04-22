@@ -3,10 +3,15 @@
 ## install
 
 ubuntu
+
+https://stackoverflow.com/a/69074383
+
 ```
 sudo apt install libcurl4-openssl-dev libssl-dev
 pip install pycurl
 ```
+
+
 
 ## basic file download
 
