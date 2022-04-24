@@ -11,6 +11,10 @@ best tutorial  https://backlog.com/git-tutorial/tw/    https://backlog.com/git-t
 
 https://stackoverflow.com/questions/1911109/how-do-i-clone-a-specific-git-branch
 
+## submodule
+
+https://www.youtube.com/watch?v=jhl7ruTPV-o
+
 ## ignore file
 
 ```
