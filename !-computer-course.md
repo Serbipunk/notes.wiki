@@ -1,6 +1,12 @@
 
 # cloud computing
 
+## cmu (can access)
+
+https://www.cs.cmu.edu/~15719/schedule.html
+
+## cmu (cannot access)
+
 2022
 
 https://www.cs.cmu.edu/~15719/schedule.html
