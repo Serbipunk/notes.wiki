@@ -1,3 +1,11 @@
+## alleviate collecting data
+
+https://blog.csdn.net/discoverer100/article/details/99501027
+
+
+
+## disable pytest
+
 ## add args 
 
 Run -> Edit Configuration
