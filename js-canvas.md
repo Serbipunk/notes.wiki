@@ -41,3 +41,11 @@ example:
 </html>
 ```
 
+## animation
+
+https://developer.mozilla.org/zh-CN/docs/Web/API/Canvas_API/Tutorial/Basic_animations#basic_animation_steps
+
+
+
+
+
