@@ -6,6 +6,12 @@ https://blog.csdn.net/discoverer100/article/details/99501027
 
 ## disable pytest
 
+
+## exclude indexing certain dir
+
+
+https://intellij-support.jetbrains.com/hc/en-us/community/posts/360000131704-Stop-continuous-indexing-of-libs-directory-in-PyCharm
+
 ## add args 
 
 Run -> Edit Configuration
