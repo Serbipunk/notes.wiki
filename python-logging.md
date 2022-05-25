@@ -13,6 +13,16 @@ Traceback (most recent call last):
 OSError: [Errno 24] Too many open files: '/data2/dataset/ss_eshop_im_dataset/aichuanda_dataflow/220425_taobao_ims_pipeline/demo/Eshop_Ims_Process_v1/task_log/im_color_analyzer/2022-05-11-16/7107.log'
 ```
 
+## logger
+
+https://docs.python.org/zh-cn/3/library/logging.html#logger-objects
+
+记录器对象
+
+记录器有以下的属性和方法。注意 永远 不要直接实例化记录器，应当通过模块级别的函数 logging.getLogger(name) 。多次使用相同的名字调用 [getLogger()](https://docs.python.org/zh-cn/3/library/logging.html#logging.getLogger) 会一直返回相同的 Logger 对象的引用。
+
+name 一般是**句点分割的层级值**, 像``foo.bar.baz`` (尽管也可以只是普通的 foo)。层次结构列表中**位于下方的记录器是**列表中较高位置的记录器的**子级**。例如，有个名叫 foo 的记录器，而名字是 foo.bar，foo.bar.baz，和 foo.bam 的记录器都是 foo 的**子级**。记录器的名字分级类似 Python 包的层级，如果您使用建议的结构 logging.getLogger(__name__) 在每个模块的基础上组织记录器，则与之完全相同。这是因为在模块里，__name__ 是该模块在 Python 包命名空间中的名字。
+
 
 ## color setting
 
