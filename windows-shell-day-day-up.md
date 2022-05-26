@@ -4,4 +4,7 @@ echo 192.168.88.207 fsrv.local.shiyijian.cc >> C:\Windows\System32\drivers\etc\h
 ipconfig /flushdns
 
 
-## 
+## 查看系统启动时间
+
+`systeminfo`
+
