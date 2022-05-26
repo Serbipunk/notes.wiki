@@ -8,3 +8,4 @@ ipconfig /flushdns
 
 `systeminfo`
 
+https://www.cnblogs.com/qtzd/p/15000896.html
