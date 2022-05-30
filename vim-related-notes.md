@@ -15,8 +15,11 @@ set expandtab
 top line gg
 last line G
 
-## copy paste words
+## previous cursor position
 
+`CTRL-o` and `CTRL-i`
+
+## copy paste words
 
 * Place the cursor on the line you want to begin cutting.
 * Press V to select the entire line, or v to select from where your cursor is.
