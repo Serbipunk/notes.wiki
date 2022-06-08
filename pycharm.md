@@ -4,6 +4,10 @@
 
 setting -> Project:XXX -> Project Structure
 
+https://intellij-support.jetbrains.com/hc/en-us/community/posts/207069905-How-to-disable-indexing-for-cetrain-directories-
+
+https://intellij-support.jetbrains.com/hc/en-us/community/posts/360000131704-Stop-continuous-indexing-of-libs-directory-in-PyCharm
+
 
 ## alleviate collecting data
 
