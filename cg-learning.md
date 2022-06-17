@@ -17,5 +17,9 @@ and each overall vertice within it is declared in the order of
 https://www.reddit.com/r/opengl/comments/6dn96r/reformatting_obj_file_vt_meaning/
 
 
+## Frustum culling 视锥体剪裁
+
+https://www.jianshu.com/p/b42b99c8ed73
+
 
 
