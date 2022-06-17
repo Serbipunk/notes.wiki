@@ -1,12 +1,12 @@
 ## .obj file
 
-###V is Vertex. 
+### V is Vertex. 
 
 ### VN is [Vertex Normal.](https://zh.wikipedia.org/zh-cn/%E9%A0%82%E9%BB%9E%E6%B3%95%E5%90%91%E9%87%8F)
 
 ### VT is Vertex Texture Coordinate. 
 
-###F represents a face/polygon, 
+### F represents a face/polygon, 
 
 and each overall vertice within it is declared in the order of APreviouslyDefinedVertexIndex/APreviouslyDefinedTexCoordIndex/APreviouslyDefinedNormalIndex (as in Vertex/TexCoord/Normal, or V/VT/VN.)
 
