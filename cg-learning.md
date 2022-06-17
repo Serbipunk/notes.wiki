@@ -10,7 +10,12 @@
 
 and each overall vertice within it is declared in the order of 
 
-`APreviouslyDefinedVertexIndex/APreviouslyDefinedTexCoordIndex/APreviouslyDefinedNormalIndex `
+`APreviouslyDefinedVertexIndex / APreviouslyDefinedTexCoordIndex / APreviouslyDefinedNormalIndex `
 
 (as in Vertex/TexCoord/Normal, or V/VT/VN.)
+
+https://www.reddit.com/r/opengl/comments/6dn96r/reformatting_obj_file_vt_meaning/
+
+
+
 
