@@ -8,5 +8,9 @@
 
 ### F represents a face/polygon, 
 
-and each overall vertice within it is declared in the order of APreviouslyDefinedVertexIndex/APreviouslyDefinedTexCoordIndex/APreviouslyDefinedNormalIndex (as in Vertex/TexCoord/Normal, or V/VT/VN.)
+and each overall vertice within it is declared in the order of 
+
+`APreviouslyDefinedVertexIndex/APreviouslyDefinedTexCoordIndex/APreviouslyDefinedNormalIndex `
+
+(as in Vertex/TexCoord/Normal, or V/VT/VN.)
 
