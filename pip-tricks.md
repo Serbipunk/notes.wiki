@@ -49,6 +49,26 @@ https://bugs.python.org/issue30090
 * debug                       Show information useful for debugging.  打开debugging的信息
 * help                        Show help for commands.  
 
+## pip list -o
+
+```
+baimr@ubuntu:~$ /home/tengbq/anaconda3/envs/posewithstyle/bin/python -m pip list -o
+Package           Version         Latest    Type
+----------------- --------------- --------- -----
+certifi           2021.5.30       2022.6.15 wheel
+numpy             1.19.2          1.19.5    wheel
+opencv-python     4.5.5.62        4.6.0.66  wheel
+Pillow            8.3.1           8.4.0     wheel
+pip               21.2.2          21.3.1    wheel
+pytz              2021.3          2022.1    wheel
+setuptools        58.0.4          59.6.0    wheel
+torch             1.9.0           1.10.2    wheel
+torchaudio        0.9.0a0+33b2469 0.10.1    wheel
+torchvision       0.10.0          0.11.2    wheel
+tqdm              4.62.3          4.64.0    wheel
+typing-extensions 3.10.0.2        4.1.1     wheel
+```
+
 ## py 27 install opencv
 
 `pip2 install opencv-python==4.2.0.32`
