@@ -47,3 +47,15 @@ https://blog.jasonmeridth.com/posts/copying-text-with-mouse-in-tmux/
 `ctrl + b, $`
 
 https://superuser.com/questions/428016/how-do-i-rename-a-session-in-tmux
+
+## tmux setup and launch shell
+
+https://stackoverflow.com/a/40009032
+
+```
+tmux new-session \; \
+  send-keys 'tail -f /var/log/monitor.log' C-m \; \
+  split-window -v \; \
+  split-window -h \; \
+  send-keys 'top' C-m \; 
+```
