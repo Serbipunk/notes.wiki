@@ -146,3 +146,19 @@ set hlsearch
 # command pipe out vim
 
 `cmd | vim -`
+
+# multiple line editing
+
+https://stackoverflow.com/a/9549765
+
+1 move to position
+
+2 `ctrl + v`  (visual block mode)
+
+3 jump to pos
+
+4 `I`
+
+5 edit
+
+6 `Esc`
