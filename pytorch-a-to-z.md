@@ -114,4 +114,9 @@ https://mathpretty.com/12068.html
 https://blog.csdn.net/qq_34806812/article/details/89385831
 
 
+## multi-gpu
+
+https://pytorch.org/tutorials/intermediate/ddp_tutorial.html    (ddp)
+
+https://www.youtube.com/watch?v=RQfK_ViGzH0   (ddp + rpc)
 
