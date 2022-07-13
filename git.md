@@ -111,3 +111,8 @@ https://gist.github.com/laispace/666dd7b27e9116faece6
 
 https://www.cyberithub.com/3-best-ways-to-list-all-the-changed-files-after-git-commit/
 
+## 危险：删除
+
+To remove & delete all changes `git clean -d -f`
+
+https://stackoverflow.com/a/49442999
