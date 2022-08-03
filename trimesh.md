@@ -1,5 +1,7 @@
 ## Features
 
+https://github.com/mikedh/trimesh/blob/main/README.md#features
+
 * Import meshes from binary/ASCII STL, Wavefront OBJ, ASCII OFF, binary/ASCII PLY, GLTF/GLB 2.0, 3MF, XAML, 3DXML, etc.
 * Import and export 2D or 3D vector paths from/to DXF or SVG files (不理解这2个格式)
 * Import geometry files using the GMSH SDK if installed (BREP, STEP, IGES, INP, BDF, etc)  (不理解)
@@ -39,3 +41,8 @@
 * Simple scene graph and transform tree which can be rendered (pyglet window, three.js in a jupyter notebook, [pyrender](https://github.com/mmatl/pyrender)) or exported. （可渲染的场景树）
 
 * Many utility functions, like transforming points, unitizing vectors, **aligning vectors**, tracking numpy arrays for changes, grouping rows, etc.
+
+## apis
+
+https://trimsh.org/trimesh.html
+
