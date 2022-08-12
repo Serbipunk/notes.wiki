@@ -11,6 +11,12 @@ sudo apt install libcurl4-openssl-dev libssl-dev
 pip install pycurl
 ```
 
+windows
+
+https://stackoverflow.com/a/47134766
+
+https://www.lfd.uci.edu/~gohlke/pythonlibs/#pycurl
+
 
 
 ## basic file download
