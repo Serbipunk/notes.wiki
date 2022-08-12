@@ -17,9 +17,21 @@ https://stackoverflow.com/a/47134766
 
 https://www.lfd.uci.edu/~gohlke/pythonlibs/#pycurl
 
+## ts
 
+### [curl: (60) SSL certificate problem]
 
-## basic file download
+Use cURL with `-k` option which allows curl to make insecure connections, that is cURL does not verify the certificate.
+
+## examples
+
+### file upload
+
+```python
+
+```
+
+### basic file download
 
 ```python
 def download(arg):
