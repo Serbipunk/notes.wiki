@@ -23,6 +23,8 @@ https://www.lfd.uci.edu/~gohlke/pythonlibs/#pycurl
 
 Use cURL with `-k` option which allows curl to make insecure connections, that is cURL does not verify the certificate.
 
+https://stackoverflow.com/a/24618403
+
 ## examples
 
 ### file upload
