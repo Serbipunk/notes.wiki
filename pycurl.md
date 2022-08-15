@@ -30,7 +30,33 @@ https://stackoverflow.com/a/24618403
 ### file upload
 
 ```python
+def upload():
+    c = pycurl.Curl()
 
+    c.setopt(pycurl.VERBOSE, False)
+
+    c.setopt(pycurl.HTTPHEADER, ['Accept-Language: en'])
+    c.setopt(c.POST, 1)
+
+    c.setopt(c.HTTPPOST, [
+        # ("pic", (c.FORM_FILE, "data/cloth.json")),
+        ("pic", (c.FORM_FILE, r"E:\local_s\COLLATION_PHOTOS\251\DFT_CLOTH_20220810_007\56+1\deformation_config\cloth.json")),
+        ("path", "/data/images/srv/ceph_fs/hmy_local_data/COLLATION_PHOTOS/251/DFT_CLOTH_20220810_007/56+1/deformation_config/cloth_upload_py.json"),
+        ("user_id", "240"),
+        ("key", "98148e13b05af5c2fda54023f28764ffc969fc40"),
+    ])
+
+    c.setopt(pycurl.URL, "https://pmapi.xiangyiai.cn/collocation_fitting_room/collocationSkuStyle/upload_skuStyle_pic/")
+
+    c.setopt(pycurl.SSL_VERIFYPEER, 0)  # python2需要加上这段类似varify=False的参数
+    c.setopt(pycurl.SSL_VERIFYHOST, 0)
+
+    c.setopt(pycurl.CONNECTTIMEOUT, 5)
+    http_code = c.getinfo_raw(pycurl.HTTP_CODE)
+    c.perform()
+    c.close()
+
+    print("http_code: {http_code}".format(http_code=http_code))
 ```
 
 ### basic file download
