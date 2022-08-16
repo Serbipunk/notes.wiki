@@ -12,7 +12,12 @@ self - reenactment
 ### FID (Frechet Inception Distance3)
 ![image](https://user-images.githubusercontent.com/12607834/184786602-6c3d4a23-8cf9-4098-b37b-3a908ff0a773.png)
 
-### CSIM
+### IQA (image quality assessment metrics)
+
+![image](https://user-images.githubusercontent.com/12607834/184787624-ba83bbe2-8cfc-4297-91f3-2c21d20fafbe.png)
+
+
+### CSIM (just for face generation)
 cosine similarity of fr embedding
 
 
