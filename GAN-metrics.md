@@ -6,8 +6,16 @@ self - reenactment
 
 ![image](https://user-images.githubusercontent.com/12607834/184787063-f4a8f5d8-50f6-4a0c-b771-e45a611a5c2e.png)
 
+![image](https://user-images.githubusercontent.com/12607834/184788194-e44bd93a-bfdf-4039-8c7c-e9c20148698d.png)
+
 
 ## computable scores
+
+### PSNR (Peak Signal-to-Noise Ratio)
+
+### SSIM (Structural Similarity Index Measure)
+
+### LPIPS (Learned Perceptual Image Patch Similarity)
 
 ### FID (Frechet Inception Distance3)
 ![image](https://user-images.githubusercontent.com/12607834/184786602-6c3d4a23-8cf9-4098-b37b-3a908ff0a773.png)
