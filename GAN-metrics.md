@@ -1,4 +1,11 @@
+cross - reenactment
+
 ![image](https://user-images.githubusercontent.com/12607834/184784799-d81ba49c-2ff7-4f19-bcfa-cd2ffcdaa656.png)
+
+self - reenactment
+
+![image](https://user-images.githubusercontent.com/12607834/184787063-f4a8f5d8-50f6-4a0c-b771-e45a611a5c2e.png)
+
 
 ## computable scores
 
