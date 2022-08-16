@@ -5,3 +5,5 @@
 看起来可以做线上demo [projectGAN](https://huggingface.co/spaces/autonomousvision/projected_gan)
 
 好像也可以做训练，但数据太难传了吧
+
+https://golden.com/wiki/Hugging_Face-39P6RJJ
