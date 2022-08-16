@@ -15,7 +15,12 @@ self - reenactment
 
 ### SSIM (Structural Similarity Index Measure)
 
-https://github.com/MagnusBai/notes/wiki/GAN-metrics
+```
+from skimage.metrics import structural_similarity
+```
+
+theory:  https://www.youtube.com/watch?v=-i3NQ-by2b8
+
 
 ### LPIPS (Learned Perceptual Image Patch Similarity)
 
