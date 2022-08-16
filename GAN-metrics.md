@@ -26,9 +26,30 @@ theory:  https://www.youtube.com/watch?v=-i3NQ-by2b8
 
 ### orb_sim
 
+```python
+def orb_sim(im1, im2):
+    orb = cv2.ORB_create()
 
-### FID (Frechet Inception Distance3)
+    kp_a, desc_a = orb.detectAndCompute(im1, None)
+    kp_b, desc_b = orb.detectAndCompute(im2, None)
+
+    # bf matcher
+    bf = cv2.BFMatcher(cv2.NORM_HAMMING, crossCheck=True)
+
+    # perform matches
+    matches = bf.match(desc_a, desc_b)
+
+    similar_regions = [m for m in matches if m.distance < 50]
+    if len(matches) == 0:
+        return 0.
+    return len(similar_regions) / len(matches)
+```
+
+### FID (Frechet Inception Distance)
+
 ![image](https://user-images.githubusercontent.com/12607834/184786602-6c3d4a23-8cf9-4098-b37b-3a908ff0a773.png)
+
+
 
 ### IQA (image quality assessment metrics)
 
