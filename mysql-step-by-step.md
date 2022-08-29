@@ -1,3 +1,9 @@
+## python library install
+
+`sudo apt install libmysqlclient-dev`
+
+`pip install mysql`
+
 ## update
 
 ```
