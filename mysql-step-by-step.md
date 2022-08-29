@@ -2,7 +2,7 @@
 
 `sudo apt install libmysqlclient-dev`
 
-`pip install mysql`
+`pip install mysql-connnector`
 
 ## update
 
