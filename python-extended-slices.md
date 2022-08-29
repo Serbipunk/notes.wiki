@@ -1,0 +1,1 @@
+https://docs.python.org/release/2.3.5/whatsnew/section-slices.html
