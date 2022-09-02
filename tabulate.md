@@ -12,3 +12,31 @@ col_names = ["Name", "Country", "Program"]
 #display table
 print(tabulate(df, headers=col_names))
 ```
+
+Table format
+
+* plain
+* simple
+* github
+* grid
+* fancy_grid
+* pipe
+* orgtbl  (+ -> |  and get markdown result)
+* jira
+* presto
+* pretty
+* psql
+* rst
+* mediawiki
+* moinmoin
+* youtrack
+* html
+* unsafehtml
+* latex
+* latex_raw
+* latex_booktabs
+* latex_longtable
+* textile
+* tsv
+
+https://pypi.org/project/tabulate/
