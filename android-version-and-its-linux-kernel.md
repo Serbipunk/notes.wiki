@@ -1,0 +1,3 @@
+https://android.stackexchange.com/questions/51651/which-android-runs-which-linux-kernel
+
+
