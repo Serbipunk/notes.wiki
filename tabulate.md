@@ -40,3 +40,10 @@ Table format
 * tsv
 
 https://pypi.org/project/tabulate/
+
+
+## alternatives
+
+terminaltables
+
+https://pypi.org/project/terminaltables/
