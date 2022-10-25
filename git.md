@@ -47,6 +47,10 @@ https://forum.freecodecamp.org/t/push-a-new-local-branch-to-a-remote-git-reposit
 
 https://stackoverflow.com/questions/1519006/how-do-you-create-a-remote-git-branch
 
+## switch existing branch
+
+`git checkout <existing branch>`
+
 ## create branch
 
 ```
