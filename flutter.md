@@ -8,6 +8,8 @@ https://www.ishir.com/blog/40829/flutter-vs-react-native-which-to-choose-in-2022
 
 ## introduction videos
 
+[Flutter 2.10: Flutter Desktop App on Windows](https://www.youtube.com/watch?v=uofgWn9R1us)
+
 https://www.bilibili.com/video/BV1tZ4y1e7sx/?spm_id_from=333.788.recommend_more_video.-1
 
 https://www.bilibili.com/video/BV1WQ4y1U7L3/
