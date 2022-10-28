@@ -6,6 +6,8 @@ https://ubuntu.com/blog/flutter-and-ubuntu-so-far
 
 ## examples
 
+https://flutter.github.io/samples/#
+
 ## introduction videos
 
 [Flutter 2.10: Flutter Desktop App on Windows](https://www.youtube.com/watch?v=uofgWn9R1us)
