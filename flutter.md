@@ -4,7 +4,7 @@ https://www.ishir.com/blog/40829/flutter-vs-react-native-which-to-choose-in-2022
 
 ![image](https://user-images.githubusercontent.com/12607834/198490399-834d66df-19a8-4049-a7d5-700fe4a0112d.png)
 
-
+https://ubuntu.com/blog/flutter-and-ubuntu-so-far
 
 ## introduction videos
 
