@@ -1,6 +1,6 @@
 ## CSE554: Geometric Computing for Biomedicine (Fall 2016)
 
-mean value coordinate作者Tao Ju (https://www.cse.wustl.edu/~taoju/)的课程！ 
+mean value coordinate作者[Tao Ju](https://www.cse.wustl.edu/~taoju/)  的课程！ 
 
 
 https://www.cse.wustl.edu/~taoju/cse554/lectures/
