@@ -9,6 +9,13 @@ https://www.cse.wustl.edu/~taoju/cse554/lectures/
 
 https://www.cse.wustl.edu/~taoju/cse546/
 
+## kent state university: CG2018
+
+http://www.cs.kent.edu/~ruttan/graphics/
+
+slides
+
+http://www.cs.kent.edu/~ruttan/graphics/lectures/
 
 ## cvut 布拉格工业大学
 
