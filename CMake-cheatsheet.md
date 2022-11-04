@@ -1,3 +1,18 @@
+## add_custom_command
+
+https://zhuanlan.zhihu.com/p/95771200
+
+```
+add_custom_command(TARGET ${EXE1}
+                   PRE_BUILD
+                   COMMAND ${CMAKE_COMMAND} -E echo oj8k
+                   VERBATIM
+)
+```
+
+PRE_BUILD  |   POST_BUILD  
+
+
 # CMake cheatsheet
 
 ## builtin variables
