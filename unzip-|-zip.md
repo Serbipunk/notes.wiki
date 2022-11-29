@@ -1,3 +1,5 @@
+# unzip
+
 ## chinese filename
 
 `unar xxx.zip`
@@ -20,6 +22,18 @@ https://askubuntu.com/questions/48158/chinese-encoding-in-names-of-compressed-fi
 
 https://askubuntu.com/a/1280470/1175143
 
+# zip
+
 ## zip compress dir
 
 `zip -r xxx.zip ddd`
+
+## compress rate
+
+* no-compress  `-0`
+
+## add password
+
+`-e`
+
+`zip -0 -er COLLATION_CONFIGS.zip COLLATION_CONFIGS`
