@@ -1,3 +1,13 @@
+## OSError: [Errno 24] Too many open files
+
+https://discuss.pytorch.org/t/too-many-open-files-when-using-dataloader/9476
+
+```python
+import torch.multiprocessing
+torch.multiprocessing.set_sharing_strategy('file_system')
+```
+
+
 ## presision
 
 `torch.set_printoptions(precision=10)`
