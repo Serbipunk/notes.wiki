@@ -3,6 +3,11 @@ installing & start service & start web monitor
 https://www.vultr.com/docs/how-to-install-rabbitmq-on-ubuntu-16-04-47
 
 
+## exchange name & routing key 
+
+https://www.cnblogs.com/love-cj/p/8250190.html
+
+
 ## ack and nack
 
 [link](https://www.rabbitmq.com/confirms.html)
