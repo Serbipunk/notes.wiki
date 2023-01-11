@@ -2,6 +2,10 @@ installing & start service & start web monitor
 
 https://www.vultr.com/docs/how-to-install-rabbitmq-on-ubuntu-16-04-47
 
+## 允许写入权限
+
+在用户界面操作
+
 
 ## exchange name & routing key 
 
