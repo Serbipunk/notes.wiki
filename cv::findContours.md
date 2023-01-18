@@ -17,14 +17,15 @@ external contours of the object (ie its boundary) are placed in hierarchy-1  外
 * `CV_RETR_TREE` calculates the full hierarchy of the contours. So you can say that object1 is nested 4 levels deep within object2 and object3 is also nested 4 levels deep.  计算所有边界和从属关系
 
 
-RETR_CCOMP example
+### RETR_CCOMP example
 
 ![image](https://user-images.githubusercontent.com/12607834/213071518-44a92bb2-4dc1-4ec2-9cf5-16a7a2df66dc.png)
 
 
-RETR_TREE example
+### RETR_TREE example
 
 grandpa, father, son, grandson
+
 ![image](https://user-images.githubusercontent.com/12607834/213071199-d6244953-bed7-4cbe-acab-f5fffd57a48c.png)
 
 
