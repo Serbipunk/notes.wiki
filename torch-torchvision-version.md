@@ -1,9 +1,10 @@
 https://www.zhaoyabo.com/?p=8291
 
+https://download.pytorch.org/whl/torch_stable.html
 
 cu117 supported ubuntu 22
 
-
+cu117     torch 1.13.0  1.13.1      cu117  0.13.0  0.13.1  0.14.0   0.14.1
 
 ## swin-beit
 
