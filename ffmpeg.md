@@ -4,6 +4,12 @@
 
 https://stackoverflow.com/questions/11400248/using-ffmpeg-to-get-video-info-why-do-i-need-to-specify-an-output-file
 
+## loop
+
+`ffmpeg -stream_loop 3 -i input.mp4 -c copy output.mp4`
+
+https://video.stackexchange.com/a/12906
+
 ## change resolution
 
 `ffmpeg -i input.mp4 -vf scale=480:320 output_320.mp4`
