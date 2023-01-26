@@ -36,6 +36,9 @@ one-dimensional coordinate arrays x1, x2,..., xn.  输入为列 | 行向量。
     array([[1, 2, 3, ..., 4, 5, 6]])
 ```
 
+## np.flipud
+
+![图片](https://user-images.githubusercontent.com/12607834/214922275-a1fc8f6c-e247-47a6-8202-b9d96cd1eb38.png)
 
 
 
