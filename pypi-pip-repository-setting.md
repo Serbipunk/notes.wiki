@@ -15,6 +15,11 @@ index-url = https://pypi.tuna.tsinghua.edu.cn/simple
 trusted-host = https://pypi.tuna.tsinghua.edu.cn
 ```
 
+https://www.cnblogs.com/xiaofeng91/p/14840128.html
+
+`pip install package_name -i http://pypi.douban.com/simple --trusted-host pypi.douban.com`
+
+
 ## linux
 https://www.jianshu.com/p/ac4df573b9d9
 
