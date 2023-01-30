@@ -59,3 +59,11 @@ tmux new-session \; \
   split-window -h \; \
   send-keys 'top' C-m \; 
 ```
+
+## create and detach
+
+```bash
+tmux new-session -d -s monitor "cd /tmp && watch nvidia-smi";
+```
+
+https://stackoverflow.com/a/31903189
