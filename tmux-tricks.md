@@ -67,3 +67,10 @@ tmux new-session -d -s monitor "cd /tmp && watch nvidia-smi";
 ```
 
 https://stackoverflow.com/a/31903189
+
+with sudo
+
+```bash
+tmux new-session -d -s monitor "cd /tmp && echo 000123 | sudo -S watch nvidia-smi"
+```
+
