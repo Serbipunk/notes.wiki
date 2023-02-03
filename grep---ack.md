@@ -15,4 +15,7 @@ https://stackoverflow.com/a/4538335
 
 `grep -inr --include \*.h --include \*.cpp CP_Image ~/path[12345] | mailx -s GREP email@domain.example`
 
+https://stackoverflow.com/a/12517022
+
+
 
