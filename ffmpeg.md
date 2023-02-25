@@ -4,6 +4,12 @@
 
 https://stackoverflow.com/questions/11400248/using-ffmpeg-to-get-video-info-why-do-i-need-to-specify-an-output-file
 
+## h265
+
+` -vcodec libx265 `
+
+https://unix.stackexchange.com/a/38380
+
 ## loop
 
 `ffmpeg -stream_loop 3 -i input.mp4 -c copy output.mp4`
