@@ -19,10 +19,19 @@ https://stackoverflow.com/questions/41328451/ssl-module-in-python-is-not-availab
 
 ## module ssl
 
+### linux
 
 `apt-get install libffi-dev`
 
 https://bugs.python.org/issue30090
+
+### windows
+
+install openssl
+
+https://blog.csdn.net/sinat_39808950/article/details/92849441
+
+https://slproweb.com/products/Win32OpenSSL.html
 
 
 
