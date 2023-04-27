@@ -16,6 +16,16 @@ https://www.bilibili.com/video/BV1tZ4y1e7sx/?spm_id_from=333.788.recommend_more_
 
 https://www.bilibili.com/video/BV1WQ4y1U7L3/
 
+## cmdline-tools component is missing
+
+```
+      Run `path/to/sdkmanager --install "cmdline-tools;latest"`
+      See https://developer.android.com/studio/command-line for more details.
+```
+
+https://stackoverflow.com/a/68492909
+
+
 ## 书籍
 
 https://book.flutterchina.club/     《flutter实战2 中文版》
