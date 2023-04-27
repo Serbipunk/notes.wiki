@@ -31,6 +31,14 @@ To resolve this, run: `flutter doctor --android-licenses`
 
 ![图片](https://user-images.githubusercontent.com/12607834/234742869-209ca666-a8a0-48e9-b515-42e2d3d91fde.png)
 
+## create demo project from cmd
+
+```bash
+ 1711  flutter create flutter_demo1_
+ 1712  cd flutter_demo1_/
+ 1713  flutter run
+```
+
 
 ## 书籍
 
