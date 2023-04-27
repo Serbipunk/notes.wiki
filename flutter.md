@@ -25,6 +25,12 @@ https://www.bilibili.com/video/BV1WQ4y1U7L3/
 
 https://stackoverflow.com/a/68492909
 
+## Some Android licenses not accepted. 
+
+To resolve this, run: `flutter doctor --android-licenses`
+
+![图片](https://user-images.githubusercontent.com/12607834/234742869-209ca666-a8a0-48e9-b515-42e2d3d91fde.png)
+
 
 ## 书籍
 
