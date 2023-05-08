@@ -1,3 +1,9 @@
+## copy to clipboard
+
+ctrl + insert  & shift + insert 
+
+https://stackoverflow.com/a/58109695
+
 ## add `sys.path.insert` into indexing
 
 ![image](https://user-images.githubusercontent.com/12607834/171382629-21f9f6ea-1ae0-46e9-ad91-4ecf103c7d4a.png)
