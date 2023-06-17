@@ -310,4 +310,5 @@ Qt5Test_DIR       = /home/raisa/Qt5.9.9/5.9.9/gcc_64/lib/cmake/Qt5Test
 Qt5Widgets_DIR    = /home/raisa/Qt5.9.9/5.9.9/gcc_64/lib/cmake/Qt5Widgets
 Qt5_DIR           = /home/raisa/Qt5.9.9/5.9.9/gcc_64/lib/cmake/Qt5
 ```
+![image](https://github.com/Serbipunk/notes/assets/12607834/a16dfdf5-28a4-45ee-a3ea-4e2ff53f69b9)
 
