@@ -35,3 +35,9 @@ https://stackoverflow.com/questions/18444194/cutting-the-videos-based-on-start-a
 
 https://stackoverflow.com/questions/40088222/ffmpeg-convert-video-to-images
 
+## resize image
+
+`ffmpeg -i input.jpg -vf scale=320:240 output_320x240.png`
+
+https://stackoverflow.com/a/28806881
+
