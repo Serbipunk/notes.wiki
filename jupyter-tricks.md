@@ -1,3 +1,16 @@
+# install jupyter 
+
+`pip install jupyterlab`
+
+https://jupyter.org/install
+
+
+# `Jupyter command jupyter-notebook not found`
+
+`pip install notebook`
+
+https://jupyter.org/install
+
 # remote jupyter from scratch
 
 
