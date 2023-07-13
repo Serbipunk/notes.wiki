@@ -12,3 +12,7 @@ https://www.khronos.org/vulkan/
 https://www.khronos.org/registry/vulkan/
 
 
+
+## glsl
+
+https://vulkan-tutorial.com/Drawing_a_triangle/Graphics_pipeline_basics/Shader_modules
