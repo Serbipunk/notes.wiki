@@ -1,3 +1,7 @@
+## django interview
+
+https://github.com/renjithsraj/django_interview_questions/blob/master/django%20interview%20questions.md
+
 
 ## FileSystemStorage
 
