@@ -3,6 +3,12 @@
 https://github.com/renjithsraj/django_interview_questions/blob/master/django%20interview%20questions.md
 
 
+## ajax
+
+https://www.youtube.com/watch?v=ejN-oAw9vC0
+
+https://www.youtube.com/watch?v=5w92yZ3gSRM
+
 ## FileSystemStorage
 
 https://docs.djangoproject.com/en/4.0/ref/files/storage/
