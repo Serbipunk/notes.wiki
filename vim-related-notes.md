@@ -19,6 +19,16 @@ last line G
 
 `CTRL-o` and `CTRL-i`
 
+## replace
+
+```
+在 Vim 中替换字符串可以使用 :s 命令。具体步骤如下：
+
+进入 Vim 编辑器并进入命令模式，即按下 Esc 键。
+输入 :%s/old/new/g，其中 old 是要被替换的字符串，new 是替换成的新字符串。
+按下回车键，Vim 会将文档中所有匹配的字符串全部替换成新的字符串。
+```
+
 ## copy paste words
 
 * Place the cursor on the line you want to begin cutting.
