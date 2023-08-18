@@ -1,0 +1,14 @@
+## primary key
+
+http://c.biancheng.net/sql/primary-key.html#:~:text=%E4%B8%BB%E9%94%AE%EF%BC%88Primary%20Key%EF%BC%89%E7%94%B1%E8%A1%A8,%E4%B8%8D%E8%83%BD%E5%87%BA%E7%8E%B0%E7%9B%B8%E5%90%8C%E7%9A%84%E5%80%BC%E3%80%82
+
+`ALTER TABLE website ADD PRIMARY KEY (id);`
+
+
+## sqlite
+
+### insert
+
+```sql
+insert into books_book  (title, subtitle, author, isbn) values ("search for morden china 2", "1500 to 1990 history", "Jonathan Spence", "1234567");
+```
