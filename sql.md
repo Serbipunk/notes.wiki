@@ -4,6 +4,29 @@ http://c.biancheng.net/sql/primary-key.html#:~:text=%E4%B8%BB%E9%94%AE%EF%BC%88P
 
 `ALTER TABLE website ADD PRIMARY KEY (id);`
 
+one or multiple (composite primary key) cols in table, must be unique and cannot be null
+
+## foreign key
+
+linked to another table's primary key.
+
+create table with foreign key:
+
+```
+CREATE TABLE `order`(
+   oid       INT           NOT NULL  AUTO_INCREMENT,
+   uid       INT  references user(id),
+   PRIMARY KEY (oid)
+);
+```
+
+delete foreign keys
+
+```
+ALTER TABLE `order`
+DROP FOREIGN KEY;
+```
+
 
 ## sqlite
 
