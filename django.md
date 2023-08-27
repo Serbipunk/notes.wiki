@@ -22,3 +22,10 @@ https://docs.djangoproject.com/en/4.0/ref/files/file/
 https://www.upgrad.com/blog/django-open-source-projects/
 
 wagtail & ownphoto is awesome
+
+
+## keep test data 
+
+(however not works)
+
+https://stackoverflow.com/a/42866802
