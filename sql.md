@@ -27,6 +27,10 @@ ALTER TABLE `order`
 DROP FOREIGN KEY;
 ```
 
+## order by 
+
+`SELECT column_list FROM table_name [WHERE condition] [ORDER BY col1, col2, ...] [ASC | DESC]`
+
 
 ## sqlite
 
@@ -35,3 +39,4 @@ DROP FOREIGN KEY;
 ```sql
 insert into books_book  (title, subtitle, author, isbn) values ("search for morden china 2", "1500 to 1990 history", "Jonathan Spence", "1234567");
 ```
+
