@@ -27,6 +27,13 @@ ALTER TABLE `order`
 DROP FOREIGN KEY;
 ```
 
+## sql select constraint
+
+http://c.biancheng.net/sql/constraint.html
+
+![image](https://github.com/Serbipunk/notes/assets/12607834/9f6bb19a-d96e-4021-aba9-53cb9d90543c)
+
+
 ## order by 
 
 `SELECT column_list FROM table_name [WHERE condition] [ORDER BY col1, col2, ...] [ASC | DESC]`
@@ -46,6 +53,19 @@ if column name with the same name of GROUP BY item, the next value will be merge
 SELECT country, TRUNCATE(SUM(uv), 2) AS total FROM website
 GROUP BY country;
 ```
+
+## distinct
+
+duplicated select condition logs will be merged into one log
+
+```sql
+SELECT DISTINCT column1, column2,.....columnN
+FROM table_name
+WHERE [condition]
+```
+
+http://c.biancheng.net/sql/distinct.html
+
 
 ## sqlite
 
