@@ -31,6 +31,21 @@ DROP FOREIGN KEY;
 
 `SELECT column_list FROM table_name [WHERE condition] [ORDER BY col1, col2, ...] [ASC | DESC]`
 
+## group by
+
+```sql
+SELECT column1, column2
+FROM table_name
+WHERE [ conditions ]
+GROUP BY column1, column2
+```
+
+if column name with the same name of GROUP BY item, the next value will be merged into a new result.
+
+```
+SELECT country, TRUNCATE(SUM(uv), 2) AS total FROM website
+GROUP BY country;
+```
 
 ## sqlite
 
