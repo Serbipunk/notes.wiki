@@ -38,4 +38,16 @@ sudo /usr/pgadmin4/bin/setup-web.sh
 
 http://127.0.0.1/pgadmin4
 
+### psql examples
+
+switch user
+
+`sudo -i -u postgres`
+
+createdb
+
+```bash
+createdb my_pgdb
+psql -d my_pgdb
+```
 
