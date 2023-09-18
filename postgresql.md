@@ -51,3 +51,14 @@ createdb my_pgdb
 psql -d my_pgdb
 ```
 
+create user
+
+https://phoenixnap.com/kb/postgres-create-user
+
+```
+sudo -u postgres createuser --superuser superusermiles -P
+```
+
+``` set 
+\password 
+```
