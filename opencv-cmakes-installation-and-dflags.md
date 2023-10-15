@@ -329,4 +329,13 @@ cmake --build . -j 8
 sudo make install
 ```
 
+## using apt installed opencv lib
 
+```make
+OPENCV_CFLAGS = $(shell pkg-config --cflags opencv)
+OPENCV_LDFLAGS = $(shell pkg-config --libs opencv)
+all: main
+
+main: main.cc
+        g++ --std=c++11 $< $(OPENCV_LDFLAGS) -o $@
+```
