@@ -8,7 +8,7 @@ grid or points
 
 ## input
 
-sparse point cloud  ->  [SfM process] -> 
+sparse point cloud  ->  [SfM process] -> 3D Guassian Splatting optimization
 
 
 
