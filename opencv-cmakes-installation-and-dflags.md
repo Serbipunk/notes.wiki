@@ -312,3 +312,21 @@ Qt5_DIR           = /home/raisa/Qt5.9.9/5.9.9/gcc_64/lib/cmake/Qt5
 ```
 ![image](https://github.com/Serbipunk/notes/assets/12607834/a16dfdf5-28a4-45ee-a3ea-4e2ff53f69b9)
 
+## build with opencv contrib
+
+https://docs.opencv.org/4.x/d7/d9f/tutorial_linux_install.html
+
+```bash
+mkdir opencv_481
+cd opencv_481/
+wget -O opencv.zip https://github.com/opencv/opencv/archive/4.x.zip
+wget -O opencv_contrib.zip https://github.com/opencv/opencv_contrib/archive/4.x.zip
+unzip opencv.zip
+unzip opencv_contrib.zip
+mkdir -p build && cd build
+cmake -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib-4.x/modules ../opencv-4.x -DCMAKE_INSTALL_PREFIX=/usr/local
+cmake --build . -j 8
+sudo make install
+```
+
+
