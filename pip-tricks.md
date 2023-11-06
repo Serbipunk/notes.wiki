@@ -8,6 +8,18 @@ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 ./python -m pip install numpy
 ```
 
+-----
+
+## install -e
+
+https://github.com/open-mmlab/mmsegmentation/blob/main/docs/en/get_started.md#installation
+
+```bash
+pip install -v -e .
+# '-v' means verbose, or more output
+# '-e' means installing a project in editable mode,
+# thus any local modifications made to the code will take effect without reinstallation.
+```
 
 -----
 
