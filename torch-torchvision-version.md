@@ -2,6 +2,18 @@
 
 https://download.pytorch.org/whl/torch_stable.html
 
+## conda install 
+
+```
+conda create --name pytorch170 python=3.7
+conda activate pytorch170
+conda install pytorch==1.7.0 torchvision torchaudio cudatoolkit=11.0 -c pytorch
+```
+
+```
+
+```
+
 
 ## cuda 11
 
