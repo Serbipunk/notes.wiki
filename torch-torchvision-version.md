@@ -2,6 +2,13 @@
 
 https://download.pytorch.org/whl/torch_stable.html
 
+## check torch cuda details
+
+```python
+torch.cuda.is_available()
+torch.version.cuda
+```
+
 ## conda install 
 
 ```
@@ -11,7 +18,9 @@ conda install pytorch==1.7.0 torchvision torchaudio cudatoolkit=11.0 -c pytorch
 ```
 
 ```
-
+conda create --name pytorch1110 python=3.8
+conda activate pytorch1110
+conda install pytorch==1.11.0 torchvision==0.12.0 torchaudio cudatoolkit=11.3 -c pytorch
 ```
 
 
