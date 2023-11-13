@@ -16,4 +16,5 @@ set-option -g default-shell /bin/bash
 setw -g mouse on
 ```
 
+selecting text:  fn + mouse
 
