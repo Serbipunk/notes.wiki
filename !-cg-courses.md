@@ -24,3 +24,8 @@ https://cw.fel.cvut.cz/b201/courses/cg/lectures/start
 ## mesh process
 
 https://people.eecs.berkeley.edu/~jrs/mesh/
+
+## drexel.edu
+
+https://www.cs.drexel.edu/~deb39/Classes/ICG/Lectures/Lecture7.pdf
+
