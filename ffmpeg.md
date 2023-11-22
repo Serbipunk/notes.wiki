@@ -41,3 +41,7 @@ https://stackoverflow.com/questions/40088222/ffmpeg-convert-video-to-images
 
 https://stackoverflow.com/a/28806881
 
+## crop video
+
+`ffmpeg -i test.mov  -filter:v "crop=1080:1080:0:300" -c:a test.mp4`
+
