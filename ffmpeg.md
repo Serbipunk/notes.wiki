@@ -35,6 +35,10 @@ https://stackoverflow.com/questions/18444194/cutting-the-videos-based-on-start-a
 
 https://stackoverflow.com/questions/40088222/ffmpeg-convert-video-to-images
 
+## image to video
+
+`ffmpeg -framerate 15 -pattern_type glob -i "*.png" -c:v libx264 base_line_softlight.mp4`
+
 ## resize image
 
 `ffmpeg -i input.jpg -vf scale=320:240 output_320x240.png`
