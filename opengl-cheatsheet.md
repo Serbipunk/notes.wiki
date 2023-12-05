@@ -12,6 +12,8 @@
 
 * [glEnableVertexAttribArray](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glEnableVertexAttribArray.xhtml) — Enable or disable a generic vertex attribute array  -- 启用或禁用通用顶点属性数组  (GLuint index)
 
-* []
+* [glVertexAttribPointer](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glVertexAttribPointer.xhtml) — define an array of generic vertex attribute data -- 定义通用顶点属性数据的数组 (GLuint index, GLint size, GLenum type, GLboolean normalized, GLsizei stride, const void * pointer)
 
+* [glGenFramebuffers](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glGenFramebuffers.xhtml) — generate framebuffer object names -- 创建帧缓冲对象名字  (GLsizei n, GLuint *ids)
 
+* [glBindFramebuffer](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glBindFramebuffer.xhtml) -- bind a framebuffer to a framebuffer target -- 将帧缓冲区绑定到帧缓冲区目标 (GLenum target, GLuint framebuffer)  target 3 cases: GL_DRAW_FRAMEBUFFER, GL_READ_FRAMEBUFFER or GL_FRAMEBUFFER
