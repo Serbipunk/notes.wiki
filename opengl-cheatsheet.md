@@ -17,3 +17,7 @@
 * [glGenFramebuffers](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glGenFramebuffers.xhtml) — generate framebuffer object names -- 创建帧缓冲对象名字  (GLsizei n, GLuint *ids)
 
 * [glBindFramebuffer](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glBindFramebuffer.xhtml) -- bind a framebuffer to a framebuffer target -- 将帧缓冲区绑定到帧缓冲区目标 (GLenum target, GLuint framebuffer)  target 3 cases: GL_DRAW_FRAMEBUFFER, GL_READ_FRAMEBUFFER or GL_FRAMEBUFFER
+
+* [glGenTextures](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glGenTextures.xhtml) -- generate texture names. -- 生成纹理名称 (
+GLsizei n, GLuint * textures)
+
