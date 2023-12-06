@@ -21,3 +21,5 @@
 * [glGenTextures](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glGenTextures.xhtml) -- generate texture names. -- 生成纹理名称 (
 GLsizei n, GLuint * textures)
 
+* [glActiveTexture](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glActiveTexture.xhtml) — select active texture unit  -- 选择活跃的纹理单元 
+
