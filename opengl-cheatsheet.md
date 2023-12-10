@@ -33,3 +33,5 @@ GLsizei n, GLuint * textures)
 
 * glTexParameterf
 
+* [glUniform1i](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glUniform.xhtml) -- Specify the value of a uniform variable for the current program object -- 指定一个统一变量(uniform variable)的值，为当前的程序对象(program object) --  (GLint location, GLint v0)
+
