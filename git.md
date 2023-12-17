@@ -15,6 +15,19 @@ https://stackoverflow.com/questions/1911109/how-do-i-clone-a-specific-git-branch
 
 https://www.youtube.com/watch?v=jhl7ruTPV-o
 
+## git cerry pick
+
+https://youtu.be/i657Bg_HAWI?feature=shared
+
+one commit 
+
+git cherry-pick $(`hash code of the commit`)
+
+multiple commits
+
+git cherry-pick $(`START_COMMIT_HASH`) $(`END_COMMIT_HASH`)
+
+
 ## ignore file
 
 ```
