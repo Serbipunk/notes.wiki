@@ -21,11 +21,11 @@ https://youtu.be/i657Bg_HAWI?feature=shared
 
 one commit 
 
-git cherry-pick $(`hash code of the commit`)
+`git cherry-pick $(`hash code of the commit`)`
 
 multiple commits
 
-git cherry-pick $(`START_COMMIT_HASH`) $(`END_COMMIT_HASH`)
+`git cherry-pick $(`START_COMMIT_HASH`) $(`END_COMMIT_HASH`)`
 
 
 ## ignore file
