@@ -27,6 +27,11 @@ multiple commits
 
 `git cherry-pick $(`START_COMMIT_HASH`) $(`END_COMMIT_HASH`)`
 
+direct run and failed
+
+![Screenshot 2023-12-18 at 1 33 11 PM](https://github.com/Serbipunk/notes/assets/150638547/19714483-cab9-4b6a-873a-e05517db19c0)
+
+
 
 ## ignore file
 
