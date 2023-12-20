@@ -16,6 +16,10 @@ https://github.com/bhushan23/Light-Estimation
 
 Bhushan (apple employee, haven later result on light estimation)
 
+LDAN's implementation
+
+![image](https://github.com/Serbipunk/notes/assets/12607834/6583bdfd-941a-4fe1-af63-5bc5fc570022)
+
 
 
 ## DiFaReli  
