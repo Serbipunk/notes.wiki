@@ -6,6 +6,8 @@ https://github.com/andrewhou1/GeomConsistentFR
 
 ## Lighting Estimation using GANs
 
+![image](https://github.com/Serbipunk/notes/assets/12607834/622e7f62-9133-4175-90f4-c515bc67597a)
+
 https://docs.google.com/presentation/d/1gV0CVkOKcKEz8NGYxGUUY294D6JeLP90Uml0sICShQs/edit#slide=id.p
 
 https://github.com/bhushan23/Light-Estimation
