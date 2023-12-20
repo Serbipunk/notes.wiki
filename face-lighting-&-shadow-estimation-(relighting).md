@@ -1,10 +1,10 @@
-## Face Relighting with Geometrically Consistent Shadows
+## Face Relighting with Geometrically Consistent Shadows (2022)
 
 https://github.com/andrewhou1/GeomConsistentFR
 
 ![image](https://github.com/Serbipunk/notes/assets/12607834/178f71ef-ffa7-4878-8319-f3171dd71e8d)
 
-## Lighting Estimation using GANs
+## Lighting Estimation using GANs (2018)
 
 ![image](https://github.com/Serbipunk/notes/assets/12607834/622e7f62-9133-4175-90f4-c515bc67597a)
 
@@ -22,16 +22,11 @@ LDAN's implementation
 
 
 
-## DiFaReli  
+## DiFaReli  (2023)
 
 seems not esimate using DECA
   
 https://diffusion-face-relighting.github.io/  
 
 ![image](https://github.com/Serbipunk/notes/assets/12607834/a3814023-feed-49ae-bf58-72830bcab0f6)
-
-
-
-
-
 
