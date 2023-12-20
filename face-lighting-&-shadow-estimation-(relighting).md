@@ -10,6 +10,8 @@ https://github.com/andrewhou1/GeomConsistentFR
 
 https://docs.google.com/presentation/d/1gV0CVkOKcKEz8NGYxGUUY294D6JeLP90Uml0sICShQs/edit#slide=id.p
 
+iverse lighting on face
+
 https://github.com/bhushan23/Light-Estimation
 
 Bhushan (apple employee, haven later result on light estimation)
