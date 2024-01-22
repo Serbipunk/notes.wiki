@@ -76,12 +76,20 @@ git checkout -b your_branch
 git push -u origin your_branch
 ```
 
-## fetch remote branch
+## fetch & merge remote branch
 
 ```
 git fetch
 git checkout origin/your_branch
 ```
+
+```
+git checkout develop
+git pull
+git checkout feat/color_transfer_blush_and_eye
+git merge develop
+```
+
 
 ## merge to master
 
