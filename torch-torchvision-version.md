@@ -32,7 +32,7 @@ https://download.pytorch.org/whl/torch_stable.html
 
 cu117 supported ubuntu 22
 
-cu117     torch [1.13.0  1.13.1]      cu117  [0.14.0   0.14.1]  py37 ~ py311
+cu117     torch [1.13.0  1.13.1]      cu117  [0.14.0   0.14.1]  py37 ~ py311 
 
 
 
@@ -57,3 +57,27 @@ torchvision==0.9.1+cu102
 torch==1.7.1+cu101
 -f  https://download.pytorch.org/whl/torch_stable.html
 torchvision==0.8.2+cu101
+
+
+
+## conda env examples:
+
+```
+name: cc3090
+channels:
+- pytorch
+- defaults
+dependencies:
+- python=3.8
+- cudatoolkit=11.8  # real 11.7
+- pytorch=1.13.0
+- scipy
+- pip
+- pip:
+  - dominate==2.6.0
+  - torchvision==0.14.0
+  - Pillow
+  - numpy
+  - visdom==0.1.8
+  - wandb==0.12.18
+```
