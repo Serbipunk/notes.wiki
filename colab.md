@@ -22,3 +22,7 @@ condacolab.install()
 
 !/usr/local/envs/gg/bin/python -c "import torch;print(torch.version.cuda)"
 ```
+
+## miniconda
+
+
