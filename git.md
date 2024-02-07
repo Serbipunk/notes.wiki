@@ -82,6 +82,14 @@ git push -u origin your_branch
 git fetch
 git checkout origin/your_branch
 ```
+(
+for single-branch (https://stackoverflow.com/a/60846265)
+```
+git remote set-branches --add origin [remote-branch]
+git fetch
+git checkout [remote-branch]
+```
+)
 
 ```
 git checkout develop
