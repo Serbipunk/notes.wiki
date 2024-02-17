@@ -18,6 +18,15 @@ BaseModel.test() -> forward()
 
 ### compute_visuals()
 
+null function
+
+### model.get_current_visuals()
+
+return Tensors
+
+### save_images()
+
+
 
 
 
