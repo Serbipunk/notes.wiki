@@ -16,6 +16,10 @@ BaseModel.test() -> forward()
         self.rec_B = self.netG_A(self.fake_A)   # G_A(G_B(B))
 ```
 
+### compute_visuals()
+
+
+
 
 
 
