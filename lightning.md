@@ -11,4 +11,10 @@ https://lightning.ai/docs/pytorch/stable/debug/debugging_advanced.html
 https://www.aryan.no/post/pix2pix/pix2pix/
 
 
+## multiple optimizers
+
+https://lightning.ai/docs/pytorch/stable/model/manual_optimization.html#use-multiple-optimizers-like-gans
+
+
+
 
