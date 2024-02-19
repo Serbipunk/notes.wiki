@@ -19,6 +19,11 @@ https://lightning.ai/docs/pytorch/stable/model/manual_optimization.html#use-mult
 
 `torchvision.utils.save_image(grid_image, fp=f'{trainer.log_dir}/epoch-{trainer.current_epoch:04}.png')`
 
+## 
+
+plot networks
+
+
 
 
 
