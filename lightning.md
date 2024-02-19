@@ -15,6 +15,10 @@ https://www.aryan.no/post/pix2pix/pix2pix/
 
 https://lightning.ai/docs/pytorch/stable/model/manual_optimization.html#use-multiple-optimizers-like-gans
 
+## set end of epoch
+
+`torchvision.utils.save_image(grid_image, fp=f'{trainer.log_dir}/epoch-{trainer.current_epoch:04}.png')`
+
 
 
 
