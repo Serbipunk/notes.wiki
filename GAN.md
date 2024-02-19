@@ -4,7 +4,7 @@
 
 https://pytorch.org/tutorials/beginner/dcgan_faces_tutorial.html
 
-```
+```python
         # (1) Update D network: maximize log(D(x)) + log(1 - D(G(z)))
 
         # (2) Update G network: maximize log(D(G(z)))
@@ -15,7 +15,7 @@ https://pytorch.org/tutorials/beginner/dcgan_faces_tutorial.html
 
 https://lightning.ai/docs/pytorch/stable/model/manual_optimization.html#use-multiple-optimizers-like-gans
 
-```
+```python
 g_opt, d_opt = self.optimizers()
 
 d_x = self.D(X)
