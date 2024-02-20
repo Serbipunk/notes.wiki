@@ -1,4 +1,6 @@
+## relationship with python_lightning
 
+https://github.com/Lightning-AI/pytorch-lightning/discussions/16688
 
 
 ## debuging 
