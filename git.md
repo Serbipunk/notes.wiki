@@ -15,6 +15,23 @@ https://stackoverflow.com/questions/1911109/how-do-i-clone-a-specific-git-branch
 
 https://www.youtube.com/watch?v=jhl7ruTPV-o
 
+
+keep submodule updated 
+
+example:
+
+the github branch prompts as follows
+
+`Submodule [ilab-sdk](https://github.com/zozonz/ilab-sdk) updated [from bfed72 to ddaa24](https://github.com/zozonz/ilab-sdk/compare/bfed72eadb347d1f6614e8c8177e6d87297b0e70...ddaa24730a7b3b7def1837fcc8db494943550390)`
+
+```
+cd ilab-sdk/
+git checkout main
+git checkout bfed72
+```
+
+
+
 ## git cerry pick
 
 https://youtu.be/i657Bg_HAWI?feature=shared
