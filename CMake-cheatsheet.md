@@ -139,7 +139,7 @@ https://blog.csdn.net/turbock/article/details/90034787
 | add_subdirectory | 在build目录中<br/>建立子文件夹 | ADD_SUBDIRECTORY(main_tests) | [add_subdirectory](https://cmake.org/cmake/help/v3.0/command/add_subdirectory.html?highlight=add_subdirectory)(source_dir [binary_dir] <br\> [EXCLUDE_FROM_ALL]) | ni |
 |cmake_policy | 恢复历史版本的cmake特性，以免除生成的bug
 | include |  |  include(cmake/Dependencies.cmake) |
-|[FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html) | 获取三方库 | `FetchContent_Declare(<name><contentOptions>...[EXCLUDE_FROM_ALL][SYSTEM][OVERRIDE_FIND_PACKAGE)` |  |  |
+|[FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html) | 获取三方库 | FetchContent_Declare(pybind11\nGIT_PROGRESS   TRUE \n GIT_SHALLOW    TRUE \n GIT_REPOSITORY https://github.com/pybind/pybind11.git \n GIT_TAG        v2.10.4 \n ) | `FetchContent_Declare(<name><contentOptions>...[EXCLUDE_FROM_ALL][SYSTEM][OVERRIDE_FIND_PACKAGE)` |  |
 
 
 
