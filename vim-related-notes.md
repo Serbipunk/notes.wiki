@@ -29,6 +29,13 @@ last line G
 按下回车键，Vim 会将文档中所有匹配的字符串全部替换成新的字符串。
 ```
 
+## show hex
+
+bin2hex
+`:%!xxd`
+hex2bin
+`:%!xxd -r`
+
 ## copy paste words
 
 * Place the cursor on the line you want to begin cutting.
