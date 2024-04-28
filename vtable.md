@@ -10,4 +10,4 @@ ld error when using make_shared (implicit way)
 
 solution 
 
-explicit way
+explicit way (shared_ptr<class>(new obj))
