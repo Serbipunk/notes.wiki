@@ -3,7 +3,7 @@
 import numpy as np
 from scipy.interpolate import griddata
 
-def calc_mesh_deformation(
+def mesh_to_ggt_map(
     image,
     input_grid_point_list,
     output_grid_point_list,
