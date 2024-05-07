@@ -8,6 +8,7 @@ def mesh_to_ggt_map(
     input_grid_point_list,
     output_grid_point_list,
 ):
+    # compute general geometric transformation maps
     destination_list = []
     for source_point in output_grid_point_list:
         destination_list.append([source_point[1], source_point[0]])
