@@ -13,7 +13,28 @@ add_custom_command(TARGET ${EXE1}
 PRE_BUILD  |   POST_BUILD  
 
 
-## [FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html#id5)[FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html#id5)
+# [FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html#id5)[FetchContent](https://cmake.org/cmake/help/latest/module/FetchContent.html#id5)
+
+example:
+
+```
+FetchContent_Declare(
+  googletest
+  GIT_REPOSITORY https://github.com/google/googletest.git
+  GIT_TAG        703bd9caab50b139428cea1aaff9974ebee5742e # release-1.10.0
+)
+
+FetchContent_Declare(
+  <name>
+  <contentOptions>...
+  [EXCLUDE_FROM_ALL]
+  [SYSTEM]
+  [OVERRIDE_FIND_PACKAGE |
+   FIND_PACKAGE_ARGS args...]
+)
+
+```
+
 
 # CMake cheatsheet
 
