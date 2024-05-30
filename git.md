@@ -171,3 +171,30 @@ https://www.cyberithub.com/3-best-ways-to-list-all-the-changed-files-after-git-c
 To remove & delete all changes `git clean -d -f`
 
 https://stackoverflow.com/a/49442999
+
+## tag
+
+https://youtu.be/govmXpDGLpo?feature=shared
+
+### create tag
+
+`git tag <tag name>` 
+
+example `git tag -a -v1.0 -m "ver 1 of ..."`
+
+### show tag
+
+`git tag`
+
+`git show v1.0`
+
+`git tag -l ""`
+
+### push tag to remote
+
+`git push origin v1.0`
+
+### delete tags
+
+`git tag -d v1.0` or `git tag --delete v1.0`
+
