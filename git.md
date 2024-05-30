@@ -198,3 +198,12 @@ example `git tag -a -v1.0 -m "ver 1 of ..."`
 
 `git tag -d v1.0` or `git tag --delete v1.0`
 
+### delete remote
+
+`git push origin -d v1.0`
+
+### pastcommit
+
+`git tag <tag name> <reference of commit>`
+
+
