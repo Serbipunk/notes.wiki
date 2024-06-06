@@ -1,3 +1,7 @@
+## execute_process
+
+https://cmake.org/cmake/help/v3.0/command/execute_process.html
+
 ## add_custom_command
 
 https://zhuanlan.zhihu.com/p/95771200
