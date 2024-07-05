@@ -38,3 +38,5 @@ GLsizei n, GLuint * textures)
 * [glGenBuffers(GLsizei n, GLuint * buffers)](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glGenBuffers.xhtml) -- 在buffers中返回2个buffer object names。不能保证名称形成一组连续的整数；但是，可以保证在调用 glGenBuffers 之前没有立即使用返回的名称。
 
 * [glUniform1i](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glUniform.xhtml) -- Specify the value of a uniform variable for the current program object -- 指定一个统一变量(uniform variable)的值，为当前的程序对象(program object) --  (GLint location, GLint v0)
+
+* [glGetUniformLocation](https://registry.khronos.org/OpenGL-Refpages/gl4/html/glGetUniformLocation.xhtml) -- 获取着色器程序中统一变量的位置 (GLuint program, const GLchar* name) -> integer that represents the location of a specific uniform variable within a program object
