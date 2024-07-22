@@ -31,6 +31,10 @@ GLsizei n, GLuint * textures)
 
 * glTexImage2D
 
+(1 channel example: `glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, m_nWidth, m_nHeight, GL_RED, GL_UNSIGNED_BYTE, m_skinMaskArray[nFaceIndex].data());`)
+
+(4 channels example: ``)
+
 * glTexSubImage2D
 
 * glTexParameterf
