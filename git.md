@@ -30,6 +30,20 @@ git checkout main
 git checkout bfed72
 ```
 
+## stash
+
+1 save change and return to HEAD
+
+`git stash save "Your stash message"`
+
+
+2 check stash list
+
+`git stash list`
+
+3 apply the stash
+
+`git stash apply stash@{0}`
 
 
 ## git cerry pick
