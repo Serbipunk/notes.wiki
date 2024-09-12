@@ -12,3 +12,9 @@ https://stackoverflow.com/questions/40327089/in-clions-debugger-how-do-i-show-th
 
 
 
+choose build tool
+image
+
+release | debug
+https://stackoverflow.com/a/59242047
+
