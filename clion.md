@@ -4,4 +4,11 @@ https://cloud.tencent.com/developer/article/1406250
 
 https://plugins.jetbrains.com/plugin/14371-opencv-image-viewer
 
+## preview pointer
+
+(MyType(*)[128])myArray
+
+https://stackoverflow.com/questions/40327089/in-clions-debugger-how-do-i-show-the-entire-contents-of-an-int-array
+
+
 
