@@ -1,6 +1,9 @@
 https://learnopengl-cn.readthedocs.io/zh/latest/
 
 
+https://github.com/devernay/osmesa-install
+
+
 ```c++
 /*
 based on: 
