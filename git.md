@@ -223,6 +223,9 @@ example `git tag -a -v1.0 -m "ver 1 of ..."`
 
 ## rebase
 
+gpt's answer:
+
+```
 To recover from committing without pulling the latest changes from the remote, follow these steps to properly integrate your changes:
 
 Fetch the latest changes from the remote repository:
@@ -255,3 +258,4 @@ bash
 Copy code
 git push origin your-branch
 By following these steps, your commit will be recovered, and your changes will be integrated with the latest updates from the remote repository.
+```
