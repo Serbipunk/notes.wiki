@@ -15,6 +15,10 @@ set expandtab
 top line gg
 last line G
 
+## disable autoindent
+
+`:set noai nocin nosi inde=`
+
 ## previous cursor position
 
 `CTRL-o` and `CTRL-i`
