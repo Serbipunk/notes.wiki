@@ -221,6 +221,58 @@ example `git tag -a -v1.0 -m "ver 1 of ..."`
 `git tag <tag name> <reference of commit>`
 
 
+## recover one directory
+
+```
+You can recover the deleted tools/ilab-makeup-transfer-tool-runner/test_data/transfer directory, especially if it is tracked by Git and Git LFS. Here are the steps:
+
+1. Check for Local Changes and Commits
+If you only deleted the directory locally but haven't committed the changes, you can easily recover it using:
+
+bash
+Copy code
+git checkout -- tools/ilab-makeup-transfer-tool-runner/test_data/transfer
+2. Check the Commit History
+If the directory was deleted in a previous commit, identify when it was last available:
+
+bash
+Copy code
+git log -- tools/ilab-makeup-transfer-tool-runner/test_data/transfer
+Look for the last commit where this directory existed.
+
+3. Recover from a Previous Commit
+Once you have the commit hash where the directory was last present, use:
+
+bash
+Copy code
+git checkout <commit_hash> -- tools/ilab-makeup-transfer-tool-runner/test_data/transfer
+This restores the directory as it was in that commit.
+
+4. Recover Files Tracked by Git LFS
+If some files were tracked with Git LFS, ensure Git LFS is installed and properly initialized:
+
+bash
+Copy code
+git lfs install
+After restoring the directory using git checkout, run:
+
+bash
+Copy code
+git lfs pull
+This will download the LFS-tracked files back into the restored directory.
+
+5. Commit the Recovered Directory (Optional)
+If needed, you can commit the recovered directory to your branch:
+
+bash
+Copy code
+git add tools/ilab-makeup-transfer-tool-runner/test_data/transfer
+git commit -m "Restore transfer directory"
+This will ensure the restored files are properly tracked again.
+```
+
+
+
 ## rebase
 
 gpt's answer:
