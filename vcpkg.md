@@ -10,3 +10,6 @@ cd vcpkg
 ```
 
 https://github.com/assimp/assimp/blob/master/Build.md#install-on-all-platforms-using-vcpkg
+
+
+Q: is it must be compiled from minGW?
