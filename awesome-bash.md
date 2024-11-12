@@ -11,3 +11,7 @@ for i in `ls`; do   echo `pwd`/$i;   ls $i | wc -l; done
 ## xargs
 
 `find train_segmentations/ -name *.png | xargs -i basename {} .png >> /tmp/id.txt`
+
+## example
+
+![image](https://github.com/user-attachments/assets/53ddd829-82fa-4e5c-bf7b-28bc1627c980)
