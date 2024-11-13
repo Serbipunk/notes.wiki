@@ -33,3 +33,11 @@
 3733 680 2455 701
 1545 680 701 85
 ```
+## right r1
+
+![Screenshot 2024-11-14 at 4 49 41 AM](https://github.com/user-attachments/assets/fc92bbdc-8243-4187-af16-da5c2282a183)
+
+
+```
+
+```
