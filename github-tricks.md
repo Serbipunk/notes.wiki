@@ -95,3 +95,9 @@ push like:
 `git push https://<GITHUB_ACCESS_TOKEN>@github.com/<GITHUB_USERNAME>/<REPOSITORY_NAME>.git`
 
 
+## project request artifact
+
+pra - upload build artifacts from PR to this PR comment post.
+
+[doc](https://github.com/marketplace/actions/pull-request-artifact)
+
