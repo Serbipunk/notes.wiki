@@ -1,3 +1,8 @@
+## cs248a (Winter 2023)
+
+https://gfxcourses.stanford.edu/cs248a/winter23/
+
+
 ## CSE554: Geometric Computing for Biomedicine (Fall 2016)
 
 mean value coordinate作者[Tao Ju](https://www.cse.wustl.edu/~taoju/)  的课程！ 
