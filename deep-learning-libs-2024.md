@@ -14,3 +14,7 @@
 `torchvision.tv_tensors`
 
 `torchvision.transform.v2`
+
+[v2/v1 API reference](https://pytorch.org/vision/main/transforms.html#v1-or-v2)
+
+
