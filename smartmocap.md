@@ -38,4 +38,9 @@ HuMoR: 3D Human Motion Model for Robust Pose Estimation
 
 https://github.com/davrempe/humor
 
+### ref21
+
+GLAMR: Global Occlusion-Aware Human Mesh Recovery with Dynamic Cameras
+
+https://github.com/NVlabs/GLAMR
 
