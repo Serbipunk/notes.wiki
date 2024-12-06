@@ -24,3 +24,18 @@
 
 
 
+## baseline 2018
+
+### ref19
+
+https://github.com/akanazawa/hmr
+
+End-to-end Recovery of Human Shape and Pose
+
+### ref 5 
+
+HuMoR: 3D Human Motion Model for Robust Pose Estimation
+
+https://github.com/davrempe/humor
+
+
