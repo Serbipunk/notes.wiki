@@ -339,3 +339,21 @@ all: main
 main: main.cc
         g++ --std=c++11 $< $(OPENCV_LDFLAGS) -o $@
 ```
+
+## MacOS m4
+
+```
+cmake -D CMAKE_BUILD_TYPE=Release \
+      -D CMAKE_INSTALL_PREFIX=/usr/local \
+      -D PYTHON3_EXECUTABLE=$(which python3) \
+      -D BUILD_opencv_python3=OFF \
+      -D BUILD_opencv_java=OFF \
+      -D WITH_CUDA=OFF \
+      -D WITH_OPENCL=OFF \
+      -D WITH_IPP=OFF \
+      -D WITH_TBB=ON \
+      -D WITH_OPENMP=OFF \
+      -D BUILD_TESTS=OFF \
+      -D BUILD_DOCS=OFF \
+      -D BUILD_EXAMPLES=OFF ..
+```
