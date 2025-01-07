@@ -10,6 +10,28 @@ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 
 -----
 
+## version
+
+`pip index versions $PKG_NAME`
+
+```
+(venv) MLS ~/git/DeepMat pip index versions pyglet
+WARNING: pip index is currently an experimental command. It may be removed/changed in a future release without prior warning.
+pyglet (2.0.20)
+Available versions: 2.0.20, 2.0.19, 2.0.18, 2.0.17, 2.0.16, 2.0.15, 2.0.14, 2.0.13, 2.0.12, 2.0.11, 2.0.10, 2.0.9, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2.1, 2.0.2, 2.0.1, 2.0.0, 1.5.31, 1.5.30, 1.5.29, 1.5.28, 1.5.27, 1.5.26, 1.5.24, 1.5.23, 1.5.22, 1.5.21, 1.5.20, 1.5.19, 1.5.18, 1.5.17, 1.5.16, 1.5.15, 1.5.14, 1.5.13, 1.5.11, 1.5.10, 1.5.9, 1.5.8, 1.5.7, 1.5.6, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.4.11, 1.4.10, 1.4.9, 1.4.8, 1.4.7, 1.4.6, 1.4.5, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.4
+(venv) MLS ~/git/DeepMat pip install pyglet==1.5.31,
+Looking in indexes: https://miles.bai%40zozo.com:****@zznz.jfrog.io/artifactory/api/pypi/zozonz-pypi/simple, https://pypi.org/simple
+Collecting pyglet==1.5.31
+  Downloading pyglet-1.5.31-py3-none-any.whl.metadata (7.6 kB)
+Downloading pyglet-1.5.31-py3-none-any.whl (1.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 26.3 MB/s eta 0:00:00
+Installing collected packages: pyglet
+Successfully installed pyglet-1.5.31
+
+```
+
+-----
+
 ## install -e
 
 https://github.com/open-mmlab/mmsegmentation/blob/main/docs/en/get_started.md#installation
