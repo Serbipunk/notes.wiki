@@ -1,0 +1,5 @@
+
+## intrinsics
+
+https://ksimek.github.io/2013/08/13/intrinsic/
+
