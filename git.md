@@ -303,3 +303,11 @@ Copy code
 git push origin your-branch
 By following these steps, your commit will be recovered, and your changes will be integrated with the latest updates from the remote repository.
 ```
+
+before rebase
+
+![Screenshot 2025-01-15 at 10 38 11](https://github.com/user-attachments/assets/08bc42df-5d36-453e-abf9-9cabf560ac3c)
+
+after rebase
+
+![Screenshot 2025-01-15 at 10 48 08](https://github.com/user-attachments/assets/615d14d7-9567-467d-aa55-a59fe8d5b0fb)
