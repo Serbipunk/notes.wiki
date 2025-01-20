@@ -274,34 +274,29 @@ To recover from committing without pulling the latest changes from the remote, f
 
 Fetch the latest changes from the remote repository:
 
-bash
-Copy code
+
 git fetch origin
 Check the difference between your local branch and the remote:
 
-bash
-Copy code
+
 git log origin/your-branch..your-branch
 This will show you the commits that are different between your local and the remote branch.
 
 Rebase your local commit onto the latest remote changes:
 
-bash
-Copy code
+
 git pull --rebase origin your-branch
 This will replay your local commit (eee449b9114ef4830b7b9e2b2c436f47b38363e1) on top of the fetched changes, avoiding a merge commit.
 
 If there are conflicts, Git will stop and let you resolve them. Resolve any conflicts, then continue the rebase:
 
-bash
-Copy code
+
 git rebase --continue
 After the rebase completes, push your changes to the remote:
 
-bash
-Copy code
 git push origin your-branch
 By following these steps, your commit will be recovered, and your changes will be integrated with the latest updates from the remote repository.
+git push  --force-with-lease origin feat/heads_and_loss
 ```
 
 before rebase
