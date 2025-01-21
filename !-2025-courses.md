@@ -8,6 +8,8 @@ https://rdi.berkeley.edu/llm-agents/f24
 
 https://uvadlc.github.io/
 
+https://uvadlc-notebooks.readthedocs.io/en/latest/index.html
+
 
 ### game 101
 
