@@ -306,3 +306,16 @@ before rebase
 after rebase
 
 ![Screenshot 2025-01-15 at 10 48 08](https://github.com/user-attachments/assets/615d14d7-9567-467d-aa55-a59fe8d5b0fb)
+
+
+
+## git lfs setting
+
+```
+git lfs install
+git lfs track "tests/data/body_shape_test_data/records.json"
+git rm --cached tests/data/body_shape_test_data/records.json
+git add tests/data/body_shape_test_data/records.json
+
+git add .gitattributes
+```
