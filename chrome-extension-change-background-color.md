@@ -1,3 +1,18 @@
+## blocksite
+
+BlockSite
+
+## pdf 
+
+printfriendly
+
+## color
+
+toggleinvert (invert!)
+
+stylus
+
+
 http://www.pc6.com/soft/FireFox_530832.html
 
 style list
