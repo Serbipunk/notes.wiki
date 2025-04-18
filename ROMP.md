@@ -16,4 +16,6 @@ pip install scipy
 pip install git+https://github.com/mattloper/chumpy@9b045ff5d6588a24a0bab52c83f032e2ba433e17
 
 wget https://github.com/Arthur151/ROMP/releases/download/V2.0/ROMP.pkl
-mv ROMP.pkl /Users/zznz/.romp/ROMP.pkl```
+mv ROMP.pkl /Users/zznz/.romp/ROMP.pkl
+
+```
