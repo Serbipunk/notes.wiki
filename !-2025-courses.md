@@ -19,4 +19,8 @@ https://uvadlc-notebooks.readthedocs.io/en/latest/index.html
 https://github.com/AshkenSC/GAMES-101/tree/master
 
 
+## articles
+
+https://www.philschmid.de/agentic-pattern
+
 
