@@ -23,4 +23,6 @@ https://github.com/AshkenSC/GAMES-101/tree/master
 
 https://www.philschmid.de/agentic-pattern
 
+## graphics
 
+http://graphics.cs.cmu.edu/courses/15-463/2019_fall/lectures/lecture3.pdf
