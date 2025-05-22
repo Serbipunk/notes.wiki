@@ -81,3 +81,7 @@ dependencies:
   - visdom==0.1.8
   - wandb==0.12.18
 ```
+
+
+
+https://data.pyg.org/whl/torch-2.2.1%2Bcu121.html
