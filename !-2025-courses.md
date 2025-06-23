@@ -1,5 +1,9 @@
 https://csdiy.wiki/
 
+### GNN
+
+https://www.youtube.com/@DeepFindr
+
 
 
 ### CS294/194-196 Large Language Model Agents
