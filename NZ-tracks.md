@@ -21,6 +21,14 @@
 ![image](https://github.com/user-attachments/assets/ee36960a-3e80-4b2a-98ca-bf27300c3494)
 
 
+## Omanawanui Track
+
+![image](https://github.com/user-attachments/assets/e6b9c500-0df2-47d8-ba52-d5d6eb6d13cb)
+
+![image](https://github.com/user-attachments/assets/bb9e1191-7051-46c8-b30e-ccf11b630c80)
+
+
+
 # forest & glaciers
 
 ## Kepler Track
