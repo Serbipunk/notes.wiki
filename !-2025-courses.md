@@ -1,5 +1,7 @@
 https://csdiy.wiki/
 
+https://erdem.pl/recent
+
 ### GNN
 
 https://www.youtube.com/@DeepFindr
