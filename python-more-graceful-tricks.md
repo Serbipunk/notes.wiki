@@ -9,3 +9,8 @@ input
 output
 
 ![Screenshot 2025-06-17 at 17 36 00](https://github.com/user-attachments/assets/2ef4bd15-d98a-41e5-ab7b-3cf9aa8218c5)
+
+
+## fsspec
+
+https://github.com/fsspec/filesystem_spec
