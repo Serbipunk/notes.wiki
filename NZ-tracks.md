@@ -36,6 +36,14 @@
 https://youtu.be/bBunBPPGemk?si=yKXHAcnYtxisMLPJ
 
 
+# bike track
+
+## paparoa track
+
+https://youtu.be/PFSrHaIIAks?si=YN3MvYFTVIBUMCzQ
+
+https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/paparoa-track/
+
 
 
 # AUS
