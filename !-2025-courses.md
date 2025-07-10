@@ -2,6 +2,9 @@ https://csdiy.wiki/
 
 https://erdem.pl/recent
 
+https://github.com/karminski/one-small-step
+
+
 ### GNN
 
 https://www.youtube.com/@DeepFindr
