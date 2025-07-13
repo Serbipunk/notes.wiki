@@ -11,3 +11,8 @@
 `Cmd/Ctrl + Shift + P` -> Search for “Python: Select Interpreter” -> choose
 
 
+## extension
+
+`cmd/ctrl + shift + x`
+
+* vim: vscodevim
