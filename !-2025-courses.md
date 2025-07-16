@@ -5,6 +5,11 @@ https://erdem.pl/recent
 https://github.com/karminski/one-small-step
 
 
+### pytorch lightning
+
+https://www.youtube.com/playlist?list=PLhhyoLH6IjfyL740PTuXef4TstxAK6nGP
+
+
 ### GNN
 
 https://www.youtube.com/@DeepFindr
