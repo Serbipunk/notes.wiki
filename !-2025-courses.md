@@ -4,6 +4,10 @@ https://erdem.pl/recent
 
 https://github.com/karminski/one-small-step
 
+### industry
+
+https://www.youtube.com/@OpenCVOfficial/streams
+
 
 ### pytorch lightning
 
