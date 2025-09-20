@@ -1,3 +1,8 @@
+GENAI AND ML 2025 FALL    Hung-yi Lee
+
+https://speech.ee.ntu.edu.tw/~hylee/GenAI-ML/2025-fall.php
+
+
 https://csdiy.wiki/
 
 https://erdem.pl/recent
