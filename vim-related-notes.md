@@ -183,3 +183,8 @@ https://stackoverflow.com/a/9549765
 5 edit
 
 6 `Esc`
+
+
+indent a block of code three levels deeper
+
+select block -> `3>` (deeper) | `3<` (shallower)
