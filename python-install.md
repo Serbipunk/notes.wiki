@@ -18,7 +18,9 @@ sudo make altinstall
 ```
 
 ✅  --with-lto improves CPU-bound code.
+
 ✅  --enable-shared lets you use libpython.so for embedding or debugging.
+
 ✅  make -j$(nproc) fully uses all cores to shorten build time.
 
 
