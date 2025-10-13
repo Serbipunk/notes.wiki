@@ -10,7 +10,7 @@ apt install -y \
   libzstd-dev \
   libcap-dev \
   libmpdec-dev \
-  gdb lcov
+  gdb lcov uuid-dev
 ```
 
 `apt install -y clang lld`
