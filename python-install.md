@@ -1,6 +1,27 @@
+## library required
+
+```
+apt install -y \
+  libgmp-dev \
+  uuid-dev \
+  tk-dev \
+  libbluetooth-dev \
+  liblz4-dev \
+  libzstd-dev \
+  libcap-dev \
+  libmpdec-dev \
+  gdb lcov
+```
+
+`apt install -y clang lld`
+
+
 ```bash
-apt-get install zlib1g-dev libffi-dev libbz2-dev
+# [gcc]
 ./configure --enable-optimizations --with-system-ffi --with-lto
+# [clang]
+CC=clang ./configure --with-lto --enable-optimizations --with-system-ffi
+
 make -j8
 make install
 ```
