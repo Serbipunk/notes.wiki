@@ -1,5 +1,5 @@
 ```bash
-apt-get install zlib1g-dev libffi-dev 
+apt-get install zlib1g-dev libffi-dev libbz2-dev
 ./configure --enable-optimizations --with-system-ffi --with-lto
 make -j8
 make install
