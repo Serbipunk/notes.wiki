@@ -1,3 +1,8 @@
+## invoke github copilot 
+
+`ctrl + shift + c` (Mac)
+
+
 ## copy to clipboard
 
 ctrl + insert  & shift + insert 
