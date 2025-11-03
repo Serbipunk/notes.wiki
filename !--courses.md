@@ -1,3 +1,6 @@
+https://cme295.stanford.edu/
+
+
 https://web.stanford.edu/class/cs25/
 
 
