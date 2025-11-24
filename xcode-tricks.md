@@ -20,3 +20,8 @@ https://stackoverflow.com/questions/17980759/xcode-select-active-developer-direc
 ## set git-lfs
 
 `sudo ln -s $(which git-lfs) $(xcode-select -p)/usr/bin/git-lfs`
+
+
+## code structure
+
+ctrl + 6
