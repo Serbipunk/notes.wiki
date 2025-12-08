@@ -1,3 +1,17 @@
+## mmap
+
+after reading the doc, it seems that this mode would avoid loading the whole file and operate
+
+```
+numpy.load(file, mmap_mode...)
+
+mmap_mode: {‘r+’, ‘r’, ‘w+’, ‘c’}, optional
+```
+
+https://numpy.org/doc/stable/reference/generated/numpy.memmap.html#numpy.memmap
+
+https://numpy.org/doc/stable/reference/generated/numpy.load.html
+
 ## meshgrid
 
 Return coordinate matrices from coordinate vectors. 从坐标向量，返回坐标矩阵
