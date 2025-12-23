@@ -1,3 +1,9 @@
+23/12/2025
+
+
+# fixed ip configuration 
+
+
 ## network management software identification
 
 ```
@@ -26,3 +32,14 @@ ip -4 addr
     inet 192.168.1.101/24 brd 192.168.1.255 scope global dynamic noprefixroute wlp2s0
        valid_lft 4251sec preferred_lft 4251sec
 ```
+
+
+# remote ssh key setting
+
+`ssh-keygen -t ed25519 -a 100 -C "your_email_or_note"`
+
+`ssh-copy-id -i ~/.ssh/id_ed25519.pub user@server_ip`
+
+
+
+[cursor_debian_static_ip_configuration.md](https://github.com/user-attachments/files/24309665/cursor_debian_static_ip_configuration.md)
