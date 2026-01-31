@@ -8,7 +8,7 @@ https://neo4j.com
 │                     Neo4j 图模型                         │
 │                                                         │
 │     (Node)                    (Node)                    │
-│   ┌────────┐  -[RELATIONSHIP]-&gt;  ┌────────┐            │
+│   ┌────────┐  -[RELATIONSHIP]->  ┌────────┐            │
 │   │ Person │                     │ Company│            │
 │   │--------│                     │--------|            │
 │   │name:   │                     │name:   │            │
