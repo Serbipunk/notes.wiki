@@ -1,3 +1,12 @@
+## Introduction to Flow Matching and Diffusion Models 2026
+
+https://diffusion.csail.mit.edu/2026/index.html
+
+https://youtu.be/GCoP2w-Cqtg?si=lmrxgT4Q8vQEYU3v
+
+
+## others
+
 https://cme295.stanford.edu/
 
 
