@@ -7,3 +7,6 @@
 RuntimeError: FlashAttention only supports Ampere GPUs or newer.
 Exception raised from mha_fwd at D:\a\flash-attention\flash-attention\csrc\flash_attn\flash_api.cpp:370 (most recent call first):
 ```
+
+
+
