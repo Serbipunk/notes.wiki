@@ -9,4 +9,9 @@ Exception raised from mha_fwd at D:\a\flash-attention\flash-attention\csrc\flash
 ```
 
 
+企业级多智能体设计实战
+
+https://time.geekbang.org/course/intro/101114301?tab=catalog
+
+
 
