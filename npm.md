@@ -34,3 +34,30 @@ https://www.jianshu.com/p/f311a3a155ff
   - 检查依赖是否有可用更新
 - npm ls
   - 显示当前项目依赖树
+
+```
+miles@miless-Mac-mini TEXTURE-PIPELINE-TESTER % npm ls
+phantom-bottle@0.1.0 /Users/miles/git/TEXTURE-PIPELINE-TESTER
+├── @emnapi/core@1.8.1 extraneous
+├── @emnapi/runtime@1.8.1 extraneous
+├── @emnapi/wasi-threads@1.1.0 extraneous
+├── @napi-rs/wasm-runtime@0.2.12 extraneous
+├── @react-three/drei@10.7.7
+├── @react-three/fiber@9.5.0
+├── @tailwindcss/postcss@4.2.1
+├── @tybys/wasm-util@0.10.1 extraneous
+├── @types/node@20.19.37
+├── @types/react-dom@19.2.3
+├── @types/react@19.2.14
+├── eslint-config-next@16.1.6
+├── eslint@9.39.4
+├── next@16.1.6
+├── react-dom@19.2.3
+├── react@19.2.3
+├── tailwindcss@4.2.1
+├── three@0.183.2
+```
+
+at :   scoped package
+
+
