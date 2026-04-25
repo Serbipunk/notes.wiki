@@ -35,3 +35,13 @@ const u2 = User("Alice");       // ❌ TypeError: Class constructor User cannot 
 ```
 
 
+## never
+
+never 类型的一个重要特点是，可以赋值给任意其他类型
+
+```
+let x: never;
+let y: string = x; // ✅ OK
+```
+
+
