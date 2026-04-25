@@ -4,7 +4,9 @@ https://webpack.js.org/
 - var : function-scoped  (global object will polutes window)
 - let / const : block-scoped
 
-JS built in 8 data types:
+
+
+## JS built in 8 data types:
 
 
 ```
@@ -17,3 +19,19 @@ object
 undefined
 null
 ```
+
+
+## class constructor
+
+```
+class User {
+  constructor(name) {
+    this.name = name;
+  }
+}
+
+const u1 = new User("Alice");  // ✅ 正确
+const u2 = User("Alice");       // ❌ TypeError: Class constructor User cannot be invoked without 'new'
+```
+
+
