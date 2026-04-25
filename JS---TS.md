@@ -1,9 +1,16 @@
 https://webpack.js.org/
 
+## interactive tool
 
-- var : function-scoped  (global object will polutes window)
+`npx tsx`
+
+
+
+## variable initialisation
+
+
+- var : function-scoped  (global object will polutes window, not recommended)
 - let / const : block-scoped
-
 
 
 ## JS built in 8 data types:
