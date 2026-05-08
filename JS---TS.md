@@ -77,3 +77,59 @@ A有，而且现在大多数现代库都是直接用 TypeScript 写实现的。
 drei 本身就是，你可以看它的源码：
 
 
+## 知识卡片：TypeScript + React 类型基础
+
+---
+
+### 卡片 1 — `interface` 是 TypeScript 专属
+
+- JavaScript **没有** `interface`，它是 TypeScript 的静态类型工具
+- 编译成 JS 后**完全消失**，零运行时开销
+- 作用：描述对象的"形状"（有哪些属性、什么类型）
+- 需要显式 `export`，不会自动导出
+
+---
+
+### 卡片 2 — `interface` vs `class`
+
+| | `interface` | `class` |
+|---|---|---|
+| 编译后存在 | ✗ 消失 | ✓ 保留 |
+| 能实例化 | ✗ | ✓ |
+| 能写方法实现 | ✗ 只能声明 | ✓ |
+| 适合场景 | 描述数据结构 | 有行为的对象蓝图 |
+
+---
+
+### 卡片 3 — `React.FC<>` 的使用建议
+
+- `React.FC<Props>` = "这是一个 React 函数组件，props 类型是 Props"
+- **历史问题**：React 17 及之前隐式包含 `children`，导致类型不严谨
+- **现代推荐**：省略 `React.FC`，直接在参数上标注类型
+
+```typescript
+// 旧写法
+const Comp: React.FC<Props> = ({ name }) => ...
+
+// 现代推荐
+const Comp = ({ name }: Props) => ...
+```
+
+---
+
+### 卡片 4 — `interface` 与 `React.FC` 的关系
+
+两者是**配合关系**，不是包含关系：
+
+```typescript
+interface CardMeshProps {   // ① 定义 props 的形状
+  toggles: TextureToggles;
+}
+
+const CardMesh: React.FC<CardMeshProps> = ({ toggles }) => {
+//              ↑ 函数类型     ↑ props 类型来自 interface
+```
+
+- `interface` 负责描述"输入长什么样"
+- `React.FC<>` 负责描述"这个函数是个组件"
+- `<CardMeshProps>` 是泛型，把两者连接起来
