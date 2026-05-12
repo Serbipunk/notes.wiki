@@ -5,6 +5,13 @@ https://diffusion.csail.mit.edu/2026/index.html
 https://youtu.be/GCoP2w-Cqtg?si=lmrxgT4Q8vQEYU3v
 
 
+## Advanced Large Language Model Agents
+
+
+https://rdi.berkeley.edu/adv-llm-agents/sp25
+
+
+
 ## others
 
 https://cme295.stanford.edu/
