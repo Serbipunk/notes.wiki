@@ -5,6 +5,22 @@ https://webpack.js.org/
 `npx tsx`
 
 
+## package.json
+
+```
+The ^ symbol is called a caret (pronounced "KAIR-it").
+
+In npm/package.json version strings, it means "compatible with this version" — specifically, it allows updates to the minor and patch versions, but locks the major version.
+
+So ^1.14.0 means: accept any version >=1.14.0 and <2.0.0.
+
+The three parts of a version are MAJOR.MINOR.PATCH:
+
+^1.14.0 → can update to 1.15.0, 1.99.9, but NOT 2.0.0
+~1.14.0 (tilde) → only patch updates: >=1.14.0 and <1.15.0
+1.14.0 (no symbol) → exact version only
+```
+
 
 ## variable initialisation
 
