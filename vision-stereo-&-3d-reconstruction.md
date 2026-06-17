@@ -12,3 +12,9 @@ X_l @ F_mat @ X_r.T = 0
 
 
 ref: https://youtu.be/izpYAwJ0Hlw?si=0FTbJPKoSmGaX1GY
+
+
+## connection with 3d camera formula
+
+X_uv = Int @ (R|t) @ X_xyz
+
