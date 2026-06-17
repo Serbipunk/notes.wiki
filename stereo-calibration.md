@@ -10,3 +10,5 @@ X_l @ F_mat @ X_r.T = 0
 
 [a b c] = L_r = X_l @ F_mat
 
+
+ref: https://youtu.be/izpYAwJ0Hlw?si=0FTbJPKoSmGaX1GY
