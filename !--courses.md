@@ -28,3 +28,8 @@ https://storrs.io/attention/
 ## data structures
 
 https://courses.csail.mit.edu/6.851/spring21/lectures/
+
+
+## understanding deep learning
+
+https://udlbook.github.io/udlbook/
