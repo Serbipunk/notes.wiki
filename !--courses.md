@@ -33,3 +33,8 @@ https://courses.csail.mit.edu/6.851/spring21/lectures/
 ## understanding deep learning
 
 https://udlbook.github.io/udlbook/
+
+
+
+
+https://youtu.be/NDdc39KYqDU?si=R-1C943z8IxaOQlp
