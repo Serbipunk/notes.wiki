@@ -1,3 +1,5 @@
+https://csdiy.wiki/深度生成模型/MIT6.S184/
+
 ## Introduction to Flow Matching and Diffusion Models 2026
 
 https://diffusion.csail.mit.edu/2026/index.html
