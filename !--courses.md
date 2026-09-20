@@ -21,6 +21,8 @@ https://cme295.stanford.edu/
 
 https://web.stanford.edu/class/cs25/
 
+https://www.byhand.ai/p/library-models-attention-self-vs-cross
+
 
 ![image](https://github.com/user-attachments/assets/432df6bf-cdb3-4193-a36c-5196150dfc46)
 
