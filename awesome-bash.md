@@ -15,3 +15,14 @@ for i in `ls`; do   echo `pwd`/$i;   ls $i | wc -l; done
 ## example
 
 ![image](https://github.com/user-attachments/assets/53ddd829-82fa-4e5c-bf7b-28bc1627c980)
+
+
+## register an exit hook
+
+```bash
+WORK_DIR=$(mktemp -d)
+cleanup() {
+    rm -rf "${WORK_DIR}"
+}
+trap cleanup EXIT
+```
