@@ -1,3 +1,9 @@
+
+Learn C# FREE Tutorial Course Beginner to Advanced!
+
+https://youtu.be/qZpMX8Re_2Q?si=mw2USjqIHJypGWXp
+
+
 https://csdiy.wiki/深度生成模型/MIT6.S184/
 
 ## Introduction to Flow Matching and Diffusion Models 2026
